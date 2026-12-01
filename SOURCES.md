@@ -41,24 +41,36 @@ Law firm bulletins (e.g., Fasken, Osler, Bennett Jones, McCarthy Tétrault, Blak
 ## 2. Cited in the current edition
 
 <!-- cited:start -->
-_Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
+_Generated from `scan.json` (current to 2026-12-01). Do not edit by hand._
 
 ### Monthly brief
 
-- **C-34 committee is hearing witnesses; C-36 second reading has begun.**
-  - [LEGISinfo: C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34)
-  - [LEGISinfo: C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
-- **Guidance is coming on surveillance pricing and agentic AI.**
-  - [CTV News: surveillance pricing (Nov. 23, 2026)](https://www.ctvnews.ca/canada/article/privacy-commissioner-says-transparency-on-surveillance-pricing-needed/)
-  - [OPC news release: GPA conference (Nov. 19, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_gpa_261119/)
-- **Vendors are your risk.**
-  - [CTV News](https://www.ctvnews.ca/canada/article/privacy-commissioner-opens-investigation-into-crime-stoppers-data-breach/)
+- **Canada confirms AI-enabled cyberattack on federal networks; data compromised.**
+  - [CTV News (Dec. 1, 2026)](https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/)
+  - [The Factum (Nov. 25, 2026)](https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664)
+- **C-22 Senate committee sends lawful access bill back with 11 amendments.**
+  - [LEGISinfo: C-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+  - [CBC News](https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-senate-9.7430455)
+- **Privacy Commissioner advises Parliament on AI and vulnerable groups.**
+  - [OPC news release (Nov. 30, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/)
+  - [OPC letter to FEWO (Nov. 25, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/)
 - **Comments on the Children's Privacy Code close January 20, 2027.**
   - [OPC Children's Privacy Code](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/)
-  - [OPC news release: GPA conference (Nov. 19, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_gpa_261119/)
 
 ### Items
 
+- **Ontario IPC publishes Ministry of Transportation breach guidance on the RROSH threshold** · ON · 2026-11-27 · last checked 2026-12-01
+  - Citation: IPC Ontario, Ministry of Transportation Breach: Assessing the Real Risk of Significant Harm Threshold under FIPPA (Nov. 27, 2026); FIPPA, R.S.O. 1990, c. F.31.
+  - [IPC Ontario news releases](https://www.ipc.on.ca/en/media-centre/news-releases)
+- **AI-enabled cyberattack on federal networks: data compromised, breach notification expected** · FED · 2026-11-25 · last checked 2026-12-01
+  - Citation: CTV News, Dec. 1, 2026; Government of Canada statement, Dec. 1, 2026; Privacy Act, R.S.C. 1985, c. P-21.
+  - [CTV News (Dec. 1, 2026)](https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/)
+  - [The Factum / Global Affairs breach (Nov. 25, 2026)](https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664)
+  - [Global News (Dec. 1, 2026)](https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/)
+- **Privacy Commissioner advises Parliament: privacy protections in AI reduce harms to vulnerable groups** · FED · 2026-11-25 · last checked 2026-12-01
+  - Citation: OPC news release, Nov. 30, 2026; Letter to FEWO, Nov. 25, 2026.
+  - [OPC news release (Nov. 30, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/)
+  - [OPC letter to FEWO (Nov. 25, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/)
 - **Privacy Commissioner to consult on surveillance pricing guidance** · FED · 2026-11-23 · last checked 2026-11-24
   - Citation: OPC news release, Nov. 23, 2026; PIPEDA, S.C. 2000, c. 5.
   - [OPC news release (Nov. 23, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/)
@@ -116,14 +128,14 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
 - **AI transparency consultation closed September 23; results not yet published** · FED · 2026-07-23 · last checked 2026-11-24
   - Citation: ISED consultation, July 23 – Sept. 23, 2026.
   - [ISED announcement](https://www.canada.ca/en/innovation-science-economic-development/news/2026/07/government-of-canada-launches-public-consultation-on-ai-transparency.html)
-- **Bill C-22: lawful access bill — civil society urges Senate amendments** · FED · 2026-06-18 · last checked 2026-11-24
+- **Bill C-22: lawful access bill — civil society urges Senate amendments** · FED · 2026-06-18 · last checked 2026-12-01
   - Citation: Bill C-22, Lawful Access Act, 2026. Sponsor: Hon. Gary Anandasangaree, Minister of Public Safety. Under study by Senate SECD committee as of Nov. 2026.
   - [OPC statement to Senate SECD (Nov. 2, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/)
   - [OPC submission to SECU](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_260526/)
   - [CBC: Commissioner urges Senate to amend C-22](https://www.cbc.ca/news/politics/senate-bill-c-22-lawful-access-9.7406213)
   - [Michael Geist: three fixes for C-22 (Nov. 2026)](https://www.michaelgeist.ca/2026/11/three-fixes-for-lawful-access-making-the-case-for-amending-bill-c-22-at-the-senate-national-security-committee/)
   - [openparliament.ca](https://openparliament.ca/bills/45-1/C-22/)
-- **Bill C-36: a new federal private-sector privacy law is before Parliament** · FED · 2026-06-15 · last checked 2026-11-24
+- **Bill C-36: a new federal private-sector privacy law is before Parliament** · FED · 2026-06-15 · last checked 2026-12-01
   - Citation: Bill C-36, 45th Parl., 1st Sess. Sponsor: Hon. Evan Solomon, Minister of Artificial Intelligence and Digital Innovation. First reading June 15, 2026.
   - [LEGISinfo: Bill C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
   - [openparliament.ca summary](https://openparliament.ca/bills/45-1/C-36/)
@@ -131,7 +143,7 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
 - **Bill C-8: critical infrastructure cybersecurity law received Royal Assent** · FED · 2026-06-15 · last checked 2026-10-04
   - Citation: S.C. 2026, c. 9 (former Bill C-8).
   - [openparliament.ca](https://openparliament.ca/bills/45-1/C-8/)
-- **Bill C-34: Safe Social Media Act — committee hearings underway** · FED · 2026-06-10 · last checked 2026-11-24
+- **Bill C-34: Safe Social Media Act — committee hearings underway** · FED · 2026-06-10 · last checked 2026-12-01
   - Citation: Bill C-34, 45th Parl., 1st Sess. Introduced June 10, 2026 (Canadian Heritage). Referred to CHPC Oct. 29, 2026.
   - [LEGISinfo: Bill C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34)
   - [CHPC study page (briefs)](https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976)
@@ -170,7 +182,7 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
   - [Baker McKenzie analysis](https://www.bakermckenzie.com/en/insight/publications/2026/03/canada-ontario-ai-scribe-guidance-signals-emerging-regulatory-baseline)
   - [IPC Ontario](https://www.ipc.on.ca/)
 
-_27 items, 56 unique source links._
+_30 items, 64 unique source links._
 <!-- cited:end -->
 
 ## 3. Update log
@@ -183,3 +195,5 @@ _27 items, 56 unique source links._
 | 2026-10-22 | LEGISinfo / openparliament.ca (C-36, C-34, C-22), OPC news releases, Quebec CAI, BC OIPC, Ontario IPC, SCC docket 41538 (no judgment yet), ISED | Children's Privacy Code (Oct. 20); WestJet investigation closed (Oct. 14); call-recording guidance on voiceprints (Oct. 8) | Clearview item now covers Court of Québec upholding the CAI order (Oct. 16), jurisdiction MULTI; children's sweep item retitled now that the Code is out; C-34 second-reading debate began Oct. 21; C-36 text corrected (second-reading debate not yet begun); brief rewritten; watch list: Code comment deadline added, C-36/C-34 entry updated | Watch entry for the draft Children's Privacy Code (now published) |
 | 2026-11-12 | LEGISinfo / openparliament.ca (C-36, C-34, C-22), CHPC committee page, OPC news, BC OIPC, CAI news and decisions, Ontario IPC, Alberta OIPC, SCC docket (41538), Budget 2026, CBC / CTV coverage | Crime Stoppers / Navigate360 breach investigations (OPC, BC OIPC); Budget 2026 funding for the Digital Safety and Data Protection Commission | C-34 now at committee (referred Oct 29; stage 2); C-22 at Senate SECD committee with OPC call for further amendments; C-36 still not debated (re-verified); SCC Facebook decision still pending (re-verified); all four brief points rewritten; watch list (C-34/C-36, C-22) updated | — |
 | 2026-11-12 (verification pass) | Budget 2026 Ch. 5, OPC news release (Oct. 27) and Senate SECD statement (Nov. 2) | — | Budget item: funding tied to C-34 per budget text (privacy role is via C-36), source now Budget Ch. 5; Crime Stoppers item cites OPC release; C-22 testimony dated Nov. 2 with OPC statement; brief points 2 and 4 | — |
+| 2026-11-24 | LEGISinfo (C-36, C-34, C-22), CHPC committee page, OPC news, BC OIPC, Ontario IPC, Alberta OIPC, SCC docket, CTV / Global News coverage | Surveillance pricing guidance (Nov. 23); GPA agentic AI resolution (Nov. 19); Smart devices research (Nov. 6) | C-34 meetings 53–55; C-36 second reading debate begun; C-22 at Senate SECD; brief rewritten | — |
+| 2026-12-01 | LEGISinfo (C-22, C-34, C-36), OPC news releases, CTV News / CBC / Global News, Ontario IPC, openparliament.ca | AI-enabled federal cyberattack (fedcyber2026); OPC AI and vulnerable groups submission (aivulnerable); Ontario IPC MoT breach RROSH guidance (onmotbreach) | C-22 stage updated to 5 (Senate report stage, 11 amendments approved Nov. 25, report tabled Nov. 26); C-34 meeting 56 (Nov. 26) added; C-36 debate Nov. 30 noted; brief rewritten around cyberattack, C-22 amendments, AI-vulnerable guidance, Children's Code deadline; watch list updated | — |

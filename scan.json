@@ -1,55 +1,55 @@
 {
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-01",
   "brief": [
     {
-      "title": "C-34 committee is hearing witnesses; C-36 second reading has begun.",
-      "text": "The Canadian Heritage committee held its first Bill C-34 hearings on November 17 and 19, with sessions continuing through the week of November 24. Bill C-36, the PIPEDA replacement, saw second reading debate begin in the House in early November. Neither is law.",
+      "title": "Canada confirms AI-enabled cyberattack on federal networks; data compromised.",
+      "text": "Prime Minister Carney confirmed on December 1 that some federal data was compromised following weeks of AI-enabled intrusions. The export-permit system (NEXCOL) was breached on November 25, taken offline, and restored November 28. National Defence's recruitment site was also among those affected. The government says it will notify affected individuals.",
       "sources": [
         [
-          "LEGISinfo: C-34",
-          "https://www.parl.ca/legisinfo/en/bill/45-1/c-34"
+          "CTV News (Dec. 1, 2026)",
+          "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
         ],
         [
-          "LEGISinfo: C-36",
-          "https://www.parl.ca/legisinfo/en/bill/45-1/c-36"
+          "The Factum (Nov. 25, 2026)",
+          "https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664"
         ]
       ]
     },
     {
-      "title": "Guidance is coming on surveillance pricing and agentic AI.",
-      "text": "On November 23 the Privacy Commissioner told the House ethics committee that his office will consult on how privacy law applies to personalized algorithmic (surveillance) pricing. At the Global Privacy Assembly in Brussels on November 18-19, he sponsored a resolution on privacy-protective agentic AI that was adopted by over 130 data protection authorities.",
+      "title": "C-22 Senate committee sends lawful access bill back with 11 amendments.",
+      "text": "The Senate's national security committee approved 11 amendments to Bill C-22 on November 25 and tabled its report on November 26. The bill is now at Senate report stage. If the Senate passes it, it returns to the House for a government response to the amendments. Senate third reading could come before the December recess.",
       "sources": [
         [
-          "CTV News: surveillance pricing (Nov. 23, 2026)",
-          "https://www.ctvnews.ca/canada/article/privacy-commissioner-says-transparency-on-surveillance-pricing-needed/"
+          "LEGISinfo: C-22",
+          "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
         ],
         [
-          "OPC news release: GPA conference (Nov. 19, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_gpa_261119/"
+          "CBC News",
+          "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-senate-9.7430455"
         ]
       ]
     },
     {
-      "title": "Vendors are your risk.",
-      "text": "The federal Commissioner is investigating Navigate360, the platform behind a large Crime Stoppers tip breach, and BC is investigating BC Crime Stoppers. Check your vendors' security and breach terms.",
+      "title": "Privacy Commissioner advises Parliament on AI and vulnerable groups.",
+      "text": "On November 25 the Privacy Commissioner submitted advice to the House Standing Committee on the Status of Women on how privacy protections built into AI tools can reduce harms for women, girls, and 2SLGBTQIA+ individuals. He flagged AI bias, AI-generated inferences, and deepfakes as the three main risk categories.",
       "sources": [
         [
-          "CTV News",
-          "https://www.ctvnews.ca/canada/article/privacy-commissioner-opens-investigation-into-crime-stoppers-data-breach/"
+          "OPC news release (Nov. 30, 2026)",
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/"
+        ],
+        [
+          "OPC letter to FEWO (Nov. 25, 2026)",
+          "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/"
         ]
       ]
     },
     {
       "title": "Comments on the Children's Privacy Code close January 20, 2027.",
-      "text": "The OPC's Children's Privacy Code consultation is open until January 20, 2027. The Privacy Commissioner also chairs the Global Privacy Assembly, which adopted a strategy and resolutions on children's privacy, agentic AI and AI in education in Brussels on November 19.",
+      "text": "The OPC's Children's Privacy Code consultation remains open until January 20, 2027. The Code sets out what PIPEDA requires for websites and apps likely used by children: privacy-protective defaults, no behavioural advertising targeting children, and opt-in consent for non-essential uses.",
       "sources": [
         [
           "OPC Children's Privacy Code",
           "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/"
-        ],
-        [
-          "OPC news release: GPA conference (Nov. 19, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_gpa_261119/"
         ]
       ]
     }
@@ -66,7 +66,12 @@
     {
       "when": "Any day",
       "what": "Supreme Court decision in Facebook v. Privacy Commissioner",
-      "why": "First top-court ruling on what \"meaningful consent\" means under PIPEDA. Heard March 19, 2026; decision still reserved as of November 24."
+      "why": "First top-court ruling on what \"meaningful consent\" means under PIPEDA. Heard March 19, 2026; decision still reserved as of December 1."
+    },
+    {
+      "when": "Before December recess (~Dec. 19)",
+      "what": "Bill C-22: Senate third reading vote",
+      "why": "Senate committee tabled report with 11 amendments November 26. If the Senate passes it, the bill returns to the House for the government to respond to each amendment."
     },
     {
       "when": "Jan 20, 2027",
@@ -76,17 +81,17 @@
     {
       "when": "Fall–Winter 2026",
       "what": "Bill C-34 committee hearings; Bill C-36 second reading",
-      "why": "C-34 committee (CHPC) began hearings November 17 and is scheduling 16 hours of witness testimony; sessions continue. C-36 second reading debate has begun in the House but no vote is set. Committee is where the text gets shaped."
+      "why": "C-34 committee (CHPC) held meetings Nov. 17, 19, 24, 26 and is scheduling more. C-36 second reading debate sat November 30 but no vote is set."
     },
     {
-      "when": "Fall–Winter 2026",
-      "what": "Bill C-22 (lawful access): Senate committee amendments",
-      "why": "A letter from 26 rights and privacy organizations on November 24 urged the Prime Minister to back targeted amendments before the Senate SECD committee wraps up. Senate votes expected before the December recess."
+      "when": "Ongoing — Dec. 1 investigation",
+      "what": "Federal AI-enabled cyberattack: scope and notification",
+      "why": "Investigation ongoing as of December 1. Scope of compromised data not yet confirmed; breach notification to affected parties expected once confirmed."
     },
     {
       "when": "Coming weeks",
       "what": "OPC consultation on surveillance (algorithmic) pricing",
-      "why": "Commissioner Dufresne announced on November 23 that the OPC will launch a public consultation on how privacy law applies to personalized pricing. Guidance will follow."
+      "why": "Commissioner Dufresne announced November 23 that the OPC will launch a public consultation on how privacy law applies to personalized pricing. Guidance will follow."
     },
     {
       "when": "No date set",
@@ -95,6 +100,106 @@
     }
   ],
   "items": [
+    {
+      "id": "fedcyber2026",
+      "date": "2026-11-25",
+      "type": "regulator",
+      "jur": "FED",
+      "priority": "act",
+      "title": "AI-enabled cyberattack on federal networks: data compromised, breach notification expected",
+      "what": "Over several weeks, attackers using AI-enabled tools gained unauthorized access to Government of Canada networks. Global Affairs Canada discovered on November 25 that its export-permit system (NEXCOL) was breached; the system was taken offline for containment and restored November 28. Prime Minister Carney confirmed on December 1 that some federal data was compromised. National Defence's recruitment site was also affected. The government says it will notify affected individuals and organizations.",
+      "why": "If you have a government contract or submitted sensitive information through any federal portal in recent weeks, watch for a notification. For every organization: AI-accelerated attacks compress your patch window. This incident is a live example of why the Privacy Commissioner has linked cyber security to privacy obligations under PIPEDA and the Privacy Act.",
+      "who": [
+        "biz",
+        "tech",
+        "public"
+      ],
+      "expert": [
+        "NEXCOL (New Export Controls Online) processes export permits for military and strategic goods, arms import permits and related certificates. The system handles applicant personal and organizational information.",
+        "The Office of the Chief Information Officer announced on December 1, 2026 that government networks had been targeted. The Canadian Centre for Cyber Security noted attackers are using automated, AI-enabled tools that can link and repeat attack stages across many targets.",
+        "Government has not publicly identified the perpetrators, their national origin, or the full scale of the data accessed.",
+        "Privacy Act, R.S.C. 1985, c. P-21, s. 6.3 (breach notification duty for federal institutions added in 2022): institutions must report material breaches to the OPC and notify affected individuals when there is a risk of significant harm.",
+        "Carney stated the AI-related threat to national security 'is only going to increase.' The incident may accelerate pressure to pass C-22 (lawful access) before the December recess.",
+        "Status as of Dec. 1, 2026: investigation ongoing; scope of compromised data not yet publicly confirmed. This item will need to be updated as more facts emerge."
+      ],
+      "cite": "CTV News, Dec. 1, 2026; Government of Canada statement, Dec. 1, 2026; Privacy Act, R.S.C. 1985, c. P-21.",
+      "sources": [
+        [
+          "CTV News (Dec. 1, 2026)",
+          "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
+        ],
+        [
+          "The Factum / Global Affairs breach (Nov. 25, 2026)",
+          "https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664"
+        ],
+        [
+          "Global News (Dec. 1, 2026)",
+          "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/"
+        ]
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "aivulnerable",
+      "date": "2026-11-25",
+      "type": "guidance",
+      "jur": "FED",
+      "priority": "prepare",
+      "title": "Privacy Commissioner advises Parliament: privacy protections in AI reduce harms to vulnerable groups",
+      "what": "On November 25 the Privacy Commissioner submitted advice to the House Standing Committee on the Status of Women (FEWO), which is studying AI's impact on women, girls, and 2SLGBTQIA+ individuals. Commissioner Dufresne argued that building privacy protections into AI tools—privacy by design—can reduce three main categories of harm: AI bias, AI-generated inferences, and synthetic content including deepfakes. A news release followed on November 30.",
+      "why": "The submission reinforces that existing privacy law already applies to AI decisions affecting equity-deserving groups. If you use AI for decisions about individuals—hiring, risk scoring, content curation—you need meaningful consent and must be able to justify that the purpose is appropriate. This is not new law, but it signals where the Commissioner will look.",
+      "who": [
+        "tech",
+        "biz",
+        "health"
+      ],
+      "expert": [
+        "Commissioner Dufresne's three-pillar framework: privacy as a fundamental right; privacy supporting innovation and the public interest; privacy as an accelerator of trust.",
+        "Three risk categories flagged: (1) AI bias — systems trained on historical data may entrench discrimination; (2) AI-generated inferences — combining innocuous data points to draw sensitive conclusions; (3) synthetic content — deepfakes can cause reputational and safety harm, disproportionately affecting women.",
+        "Submission presented to FEWO on November 25, 2026; news release issued November 30. Full letter published on the OPC website.",
+        "Operative framework is PIPEDA Schedule 1, Principles 4.2 (limiting collection and use), 4.3 (consent), and 4.9.1 (accuracy), read together with the Commissioner's existing AI guidance."
+      ],
+      "cite": "OPC news release, Nov. 30, 2026; Letter to FEWO, Nov. 25, 2026.",
+      "sources": [
+        [
+          "OPC news release (Nov. 30, 2026)",
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/"
+        ],
+        [
+          "OPC letter to FEWO (Nov. 25, 2026)",
+          "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/"
+        ]
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "onmotbreach",
+      "date": "2026-11-27",
+      "type": "guidance",
+      "jur": "ON",
+      "priority": "act",
+      "title": "Ontario IPC publishes Ministry of Transportation breach guidance on the RROSH threshold",
+      "what": "On November 27 the Ontario Information and Privacy Commissioner published a resource using the Ministry of Transportation as a case study for assessing whether a privacy breach meets the \"real risk of significant harm\" (RROSH) threshold that triggers mandatory reporting under FIPPA and notification of affected individuals.",
+      "why": "If you are an Ontario public institution, this is the clearest walkthrough available of how the IPC will evaluate whether your breach requires you to report and notify. Use it to test your own breach-response procedures.",
+      "who": [
+        "health",
+        "biz",
+        "public"
+      ],
+      "expert": [
+        "RROSH is the trigger for mandatory breach reporting to the IPC and notification of affected individuals under the Freedom of Information and Protection of Privacy Act (R.S.O. 1990, c. F.31) as amended.",
+        "The IPC's resource uses the MoT breach as a worked example of factors that inform the RROSH analysis: sensitivity of information, number of individuals affected, likelihood of misuse, and mitigating factors (e.g., encryption).",
+        "Published November 27, 2026. This is guidance, not a binding order or report of findings."
+      ],
+      "cite": "IPC Ontario, Ministry of Transportation Breach: Assessing the Real Risk of Significant Harm Threshold under FIPPA (Nov. 27, 2026); FIPPA, R.S.O. 1990, c. F.31.",
+      "sources": [
+        [
+          "IPC Ontario news releases",
+          "https://www.ipc.on.ca/en/media-centre/news-releases"
+        ]
+      ],
+      "checked": "2026-12-01"
+    },
     {
       "id": "surveillancepricing",
       "date": "2026-11-23",
@@ -273,7 +378,7 @@
       "jur": "FED",
       "priority": "prepare",
       "title": "Bill C-36: a new federal private-sector privacy law is before Parliament",
-      "what": "The government has tabled the Protecting Privacy and Consumer Data Act. It would replace the privacy part of PIPEDA, the law most Canadian businesses follow today. It was introduced in June. Second-reading debate began in the House in early November 2026 but has not yet concluded.",
+      "what": "The government has tabled the Protecting Privacy and Consumer Data Act. It would replace the privacy part of PIPEDA, the law most Canadian businesses follow today. It was introduced in June. Second-reading debate continued in the House on November 30, 2026, but has not yet concluded and no vote is set.",
       "why": "If it passes, privacy mistakes could cost real money. The new commission could impose penalties of up to $10 million or 3% of worldwide revenue, and the most serious offences carry fines of up to $25 million or 5%. People could also sue after a regulator finds a violation. Nothing changes for you yet, but this is the moment to find out what personal information you hold and where it goes.",
       "who": [
         "smb",
@@ -293,7 +398,7 @@
         "Privacy impact assessment required before transferring personal information outside Canada, which goes beyond C-27.",
         "Right to an explanation of predictions, recommendations or decisions by automated systems with significant impacts.",
         "Private right of action following a Commission finding of contravention.",
-        "Second reading debate: began in the House (Hansard Nov. 3 and ongoing). No vote set as of Nov. 24, 2026."
+        "Second reading debate: began in the House (Hansard Nov. 3 and ongoing; debate sat Nov. 30). No vote set as of Dec. 1, 2026."
       ],
       "cite": "Bill C-36, 45th Parl., 1st Sess. Sponsor: Hon. Evan Solomon, Minister of Artificial Intelligence and Digital Innovation. First reading June 15, 2026.",
       "sources": [
@@ -310,7 +415,7 @@
           "https://www.weirfoulds.com/bill-c-36-and-the-future-of-canadas-federal-private-sector-privacy-law-what-has-changed-what-it-means-and-what-to-do-now"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "c34",
@@ -319,7 +424,7 @@
       "jur": "FED",
       "priority": "watch",
       "title": "Bill C-34: Safe Social Media Act — committee hearings underway",
-      "what": "A companion to C-36 that sets safety duties for social media platforms and AI chatbot services, including an under-16 account restriction, tools to block and report harmful content, and labelling of AI-generated content. A new Digital Safety Commission would enforce it. The House passed it at second reading on October 29. The Canadian Heritage committee (CHPC) held its first hearings on November 17 and 19, with sessions continuing the week of November 24. The committee approved at least 16 hours of witness testimony.",
+      "what": "A companion to C-36 that sets safety duties for social media platforms and AI chatbot services, including an under-16 account restriction, tools to block and report harmful content, and labelling of AI-generated content. A new Digital Safety Commission would enforce it. The House passed it at second reading on October 29. The Canadian Heritage committee (CHPC) held hearings on November 17 (meeting 53), 19 (meeting 54), 24 (meeting 55), and 26 (meeting 56).",
       "why": "Most small organizations won't be regulated directly. If you run an online community, app or chatbot used by young people, watch this closely, because age checks raise their own privacy questions.",
       "who": [
         "tech"
@@ -330,7 +435,7 @@
         "Under-16 account restriction can be exempted where the regulator is satisfied sufficient safeguards exist.",
         "Part 2 creates the Digital Safety Commission of Canada with audit, compliance-order and AMP powers.",
         "Privacy angle: accredited researchers get a regulator-supervised, \"privacy-preserving\" route to platform data. Age-assurance methods are left to regulation and guidance.",
-        "Second reading agreed to Oct. 29, 2026; referred to CHPC. Committee meetings: Nov. 17 (meeting 53) and Nov. 19 (meeting 54) held. Witnesses at first hearings included Canadian Constitution Foundation, Raise the Age Canada, Amanda Todd Legacy Society, Kids Help Phone, and OpenMedia. Next meeting scheduled Nov. 24 at 3:30 p.m. CHPC accepts written briefs of up to 2,000 words."
+        "Committee meetings held: Nov. 17 (meeting 53), Nov. 19 (meeting 54), Nov. 24 (meeting 55), Nov. 26 (meeting 56). CHPC accepts written briefs of up to 2,000 words. Committee has approved at least 16 hours of witness testimony."
       ],
       "cite": "Bill C-34, 45th Parl., 1st Sess. Introduced June 10, 2026 (Canadian Heritage). Referred to CHPC Oct. 29, 2026.",
       "sources": [
@@ -351,7 +456,7 @@
           "https://www.nationalobserver.com/2026/11/23/news/youth-social-media-ban-committee"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "c22",
@@ -360,20 +465,20 @@
       "jur": "FED",
       "priority": "watch",
       "title": "Bill C-22: lawful access bill — civil society urges Senate amendments",
-      "what": "This bill makes it easier for police and CSIS to get information from online service providers, such as confirming whether a provider has a customer, and requires providers to be technically able to help with authorized requests. It has passed the House and is now being studied by the Senate's national security committee. On November 24 a letter from 26 rights, refugee and privacy organizations urged the Prime Minister to back targeted amendments before the committee finishes its work.",
+      "what": "This bill makes it easier for police and CSIS to get information from online service providers. It passed the House and was studied by the Senate's national security committee, which heard 54 witnesses over 11 hours between November 2 and 23. The committee approved 11 amendments on November 25 and tabled its report on November 26. The bill is now at Senate report stage awaiting a final Senate vote before returning to the House for a government response to the amendments.",
       "why": "If you provide internet, messaging, hosting or other electronic services, this could create new obligations to respond to requests and keep certain data. Senate amendments are still possible and expected before the December recess.",
       "who": [
         "telecom",
         "tech"
       ],
-      "stage": 4,
+      "stage": 5,
       "expert": [
-        "Part 1 amends the Criminal Code and related statutes: expedited confirmation of subscriber information, clarified authority to examine computer data, and orders for transmission data held by foreign providers. Critics flag a \"reasonable suspicion\" threshold for some powers.",
+        "Part 1 amends the Criminal Code and related statutes: expedited confirmation of subscriber information, clarified authority to examine computer data, and orders for transmission data held by foreign providers.",
         "Part 2 enacts the Supporting Authorized Access to Information Act, imposing capability obligations on electronic service providers, including possible metadata retention.",
-        "House made limited amendments before passing the bill: metadata retention period reduced from one year to six months; a narrow compelled-decryption clause added.",
-        "OPC (May 26, 2026) urged: a closed list of subscriber identifiers, limiting demands to telecom providers, a necessity and proportionality test, protection of encryption, and a carve-out letting providers report to privacy regulators.",
-        "Successor to the lawful-access parts of Bill C-2 (2025).",
-        "Senate referred the bill to the Standing Senate Committee on National Security, Defence and Veterans Affairs (SECD). On Nov. 2, 2026 Commissioner Dufresne told SECD the definition of subscriber information and the range of people it can be demanded from remain broad for a reasonable-suspicion threshold. Nov. 24, 2026: 26 civil-society organizations wrote to PM Carney urging him to back Senate amendments."
+        "Senate committee (SECD) heard 54 witnesses over 11 hours (Nov. 2–23) and voted on 19 proposed amendments, approving 11. Report tabled November 26, 2026.",
+        "If the Senate passes the bill with amendments, it returns to the House where the government may accept, reject or propose alternatives for each amendment.",
+        "OPC (May 26, 2026) had urged: a closed list of subscriber identifiers, limiting demands to telecom providers, a necessity and proportionality test, protection of encryption, and a carve-out letting providers report to privacy regulators.",
+        "Successor to the lawful-access parts of Bill C-2 (2025)."
       ],
       "cite": "Bill C-22, Lawful Access Act, 2026. Sponsor: Hon. Gary Anandasangaree, Minister of Public Safety. Under study by Senate SECD committee as of Nov. 2026.",
       "sources": [
@@ -398,7 +503,7 @@
           "https://openparliament.ca/bills/45-1/C-22/"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "c8",
