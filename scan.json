@@ -1,52 +1,46 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-29",
   "brief": [
     {
-      "title": "Canada confirms AI-enabled cyberattack on federal networks; data compromised.",
-      "text": "Prime Minister Carney confirmed on December 1 that some federal data was compromised following weeks of AI-enabled intrusions. The export-permit system (NEXCOL) was breached on November 25, taken offline, and restored November 28. National Defence's recruitment site was also among those affected. The government says it will notify affected individuals.",
+      "title": "Lawful access is now law, but not yet in force.",
+      "text": "Bill C-22 received Royal Assent on December 16. The police and CSIS powers in Part 1 start on the 180th day after that (June 14, 2027). The new duties for electronic service providers in Part 2 start on a date cabinet has yet to set.",
       "sources": [
         [
-          "CTV News (Dec. 1, 2026)",
-          "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
-        ],
-        [
-          "The Factum (Nov. 25, 2026)",
-          "https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664"
-        ]
-      ]
-    },
-    {
-      "title": "C-22 Senate committee sends lawful access bill back with 11 amendments.",
-      "text": "The Senate's national security committee approved 11 amendments to Bill C-22 on November 25 and tabled its report on November 26. The bill is now at Senate report stage. If the Senate passes it, it returns to the House for a government response to the amendments. Senate third reading could come before the December recess.",
-      "sources": [
-        [
-          "LEGISinfo: C-22",
+          "LEGISinfo: C-22 (Royal Assent Dec. 16)",
           "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
         ],
         [
-          "CBC News",
-          "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-senate-9.7430455"
+          "Lawful Access Act, 2026 (assented text)",
+          "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
         ]
       ]
     },
     {
-      "title": "Privacy Commissioner advises Parliament on AI and vulnerable groups.",
-      "text": "On November 25 the Privacy Commissioner submitted advice to the House Standing Committee on the Status of Women on how privacy protections built into AI tools can reduce harms for women, girls, and 2SLGBTQIA+ individuals. He flagged AI bias, AI-generated inferences, and deepfakes as the three main risk categories.",
+      "title": "AI-assisted intrusions: a Bell investigation and federal breach numbers.",
+      "text": "The Privacy Commissioner opened an investigation on December 17 into a November breach at Bell Canada, where an attacker reportedly used AI tools. Separately, Global Affairs Canada says about 4,600 people or organizations were affected by the breach of its export-permit system.",
       "sources": [
         [
-          "OPC news release (Nov. 30, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/"
+          "OPC news release (Dec. 17, 2026)",
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/"
         ],
         [
-          "OPC letter to FEWO (Nov. 25, 2026)",
-          "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/"
+          "Global Affairs Canada update",
+          "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html"
         ]
       ]
     },
     {
-      "title": "Comments on the Children's Privacy Code close January 20, 2027.",
-      "text": "The OPC's Children's Privacy Code consultation remains open until January 20, 2027. The Code sets out what PIPEDA requires for websites and apps likely used by children: privacy-protective defaults, no behavioural advertising targeting children, and opt-in consent for non-essential uses.",
+      "title": "The new privacy and online safety bills carry into 2027.",
+      "text": "Neither is law. C-36 is still at second reading in the House, last debated November 30. C-34 is at committee, which takes written briefs until January 11, 2027. Comments on the Children's Privacy Code close January 20.",
       "sources": [
+        [
+          "LEGISinfo: Bill C-36",
+          "https://www.parl.ca/legisinfo/en/bill/45-1/c-36"
+        ],
+        [
+          "CHPC study page (briefs)",
+          "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976"
+        ],
         [
           "OPC Children's Privacy Code",
           "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/"
@@ -66,12 +60,12 @@
     {
       "when": "Any day",
       "what": "Supreme Court decision in Facebook v. Privacy Commissioner",
-      "why": "First top-court ruling on what \"meaningful consent\" means under PIPEDA. Heard March 19, 2026; decision still reserved as of December 1."
+      "why": "First top-court ruling on what \"meaningful consent\" means under PIPEDA. Heard March 19, 2026; decision still reserved as of December 29."
     },
     {
-      "when": "Before December recess (~Dec. 19)",
-      "what": "Bill C-22: Senate third reading vote",
-      "why": "Senate committee tabled report with 11 amendments November 26. If the Senate passes it, the bill returns to the House for the government to respond to each amendment."
+      "when": "Jan 11, 2027",
+      "what": "Written briefs on Bill C-34 close",
+      "why": "The Canadian Heritage committee accepts briefs of up to 2,000 words. C-34 is not law."
     },
     {
       "when": "Jan 20, 2027",
@@ -79,14 +73,19 @@
       "why": "The Code may be revised after comments; now is the time to raise practical problems."
     },
     {
-      "when": "Fall–Winter 2026",
-      "what": "Bill C-34 committee hearings; Bill C-36 second reading",
-      "why": "C-34 committee (CHPC) held meetings Nov. 17, 19, 24, 26 and is scheduling more. C-36 second reading debate sat November 30 but no vote is set."
+      "when": "Early 2027",
+      "what": "Bill C-36 second reading vote",
+      "why": "Still at second reading; last debated November 30. No vote date set."
     },
     {
-      "when": "Ongoing — Dec. 1 investigation",
-      "what": "Federal AI-enabled cyberattack: scope and notification",
-      "why": "Investigation ongoing as of December 1. Scope of compromised data not yet confirmed; breach notification to affected parties expected once confirmed."
+      "when": "June 14, 2027",
+      "what": "Lawful Access Act Part 1 comes into force",
+      "why": "Part 2 starts on a date cabinet sets by order; watch for that order and draft regulations, including on metadata retention."
+    },
+    {
+      "when": "Ongoing",
+      "what": "AI-assisted breach investigations (Bell; federal networks)",
+      "why": "The OPC has released no findings on Bell. Watch for further federal notifications or findings."
     },
     {
       "when": "Coming weeks",
@@ -106,38 +105,39 @@
       "type": "regulator",
       "jur": "FED",
       "priority": "act",
-      "title": "AI-enabled cyberattack on federal networks: data compromised, breach notification expected",
-      "what": "Over several weeks, attackers using AI-enabled tools gained unauthorized access to Government of Canada networks. Global Affairs Canada discovered on November 25 that its export-permit system (NEXCOL) was breached; the system was taken offline for containment and restored November 28. Prime Minister Carney confirmed on December 1 that some federal data was compromised. National Defence's recruitment site was also affected. The government says it will notify affected individuals and organizations.",
-      "why": "If you have a government contract or submitted sensitive information through any federal portal in recent weeks, watch for a notification. For every organization: AI-accelerated attacks compress your patch window. This incident is a live example of why the Privacy Commissioner has linked cyber security to privacy obligations under PIPEDA and the Privacy Act.",
+      "title": "AI-enabled intrusions on federal networks: export-permit breach affected about 4,600",
+      "what": "The government reported unauthorized activity on federal networks that appears to involve AI-enabled tools. Global Affairs Canada found on November 25 that its export-permit system (NEXCOL) was breached; service was restored November 28. It says about 4,600 individuals or organizations and about 125,000 documents were affected, and that it has contacted them. The Cyber Centre said on December 3 that no other incidents had compromised data.",
+      "why": "If you have applied for export or import permits, check for a notice from Global Affairs Canada. Every organization should assume attackers can now move faster: review patching, access controls and breach response.",
       "who": [
         "biz",
         "tech",
         "public"
       ],
       "expert": [
-        "NEXCOL (New Export Controls Online) processes export permits for military and strategic goods, arms import permits and related certificates. The system handles applicant personal and organizational information.",
-        "The Office of the Chief Information Officer announced on December 1, 2026 that government networks had been targeted. The Canadian Centre for Cyber Security noted attackers are using automated, AI-enabled tools that can link and repeat attack stages across many targets.",
-        "Government has not publicly identified the perpetrators, their national origin, or the full scale of the data accessed.",
-        "Privacy Act, R.S.C. 1985, c. P-21, s. 6.3 (breach notification duty for federal institutions added in 2022): institutions must report material breaches to the OPC and notify affected individuals when there is a risk of significant harm.",
-        "Carney stated the AI-related threat to national security 'is only going to increase.' The incident may accelerate pressure to pass C-22 (lawful access) before the December recess.",
-        "Status as of Dec. 1, 2026: investigation ongoing; scope of compromised data not yet publicly confirmed. This item will need to be updated as more facts emerge."
+        "Prime Minister Carney confirmed on December 1 that some federal data was compromised.",
+        "Cyber Centre (Dec. 3): the Canadian Armed Forces recruitment portal was taken offline as a precaution; further analysis found no data breach.",
+        "The Privacy Act does not itself require breach reporting. Federal institutions report material privacy breaches to the OPC and Treasury Board under Treasury Board policy."
       ],
-      "cite": "CTV News, Dec. 1, 2026; Government of Canada statement, Dec. 1, 2026; Privacy Act, R.S.C. 1985, c. P-21.",
+      "cite": "Global Affairs Canada update (Dec. 2026); Canadian Centre for Cyber Security, Dec. 3, 2026.",
       "sources": [
+        [
+          "Global Affairs Canada update",
+          "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html"
+        ],
+        [
+          "Cyber Centre update (Dec. 3, 2026)",
+          "https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment"
+        ],
         [
           "CTV News (Dec. 1, 2026)",
           "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
         ],
         [
-          "The Factum / Global Affairs breach (Nov. 25, 2026)",
-          "https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664"
-        ],
-        [
-          "Global News (Dec. 1, 2026)",
-          "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/"
+          "OPC: breach reporting under the Privacy Act",
+          "https://www.priv.gc.ca/en/privacy-and-transparency-at-the-opc/proactive-disclosure/opc-parl-bp/ethi_20260507/is_ethi_20260507/"
         ]
       ],
-      "checked": "2026-12-01"
+      "checked": "2026-12-29"
     },
     {
       "id": "aivulnerable",
@@ -217,14 +217,14 @@
       "expert": [
         "Commissioner Dufresne told ETHI that people may have little awareness that personal information is influencing the prices they are offered, limiting their ability to recognize or challenge differential treatment.",
         "Existing framework: meaningful consent (PIPEDA Schedule 1, Principle 4.3) and appropriate purposes (Principle 4.2.1). The Commissioner noted no complaints have yet been received about surveillance pricing.",
-        "Consultation to be announced; guidance expected in months. The ETHI study continues.",
+        "The OPC release describes an exploratory consultation, with guidance expected in the new year. No launch of the consultation was found as of December 29.",
         "Context: a parallel concern to algorithmic pricing guidance being pursued by competition regulators in Canada and elsewhere."
       ],
       "cite": "OPC news release, Nov. 23, 2026; PIPEDA, S.C. 2000, c. 5.",
       "sources": [
         [
           "OPC news release (Nov. 23, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/"
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261123/"
         ],
         [
           "CTV News",
@@ -235,7 +235,7 @@
           "https://globalnews.ca/news/12163118/surveillance-pricing-awareness-privacy-commissioner/"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-29"
     },
     {
       "id": "gpa2026",
@@ -378,7 +378,7 @@
       "jur": "FED",
       "priority": "prepare",
       "title": "Bill C-36: a new federal private-sector privacy law is before Parliament",
-      "what": "The government has tabled the Protecting Privacy and Consumer Data Act. It would replace the privacy part of PIPEDA, the law most Canadian businesses follow today. It was introduced in June. Second-reading debate continued in the House on November 30, 2026, but has not yet concluded and no vote is set.",
+      "what": "The government has tabled the Protecting Privacy and Consumer Data Act. It would replace the privacy part of PIPEDA, the law most Canadian businesses follow today. It was introduced in June and is still at second reading in the House; the last debate was November 30.",
       "why": "If it passes, privacy mistakes could cost real money. The new commission could impose penalties of up to $10 million or 3% of worldwide revenue, and the most serious offences carry fines of up to $25 million or 5%. People could also sue after a regulator finds a violation. Nothing changes for you yet, but this is the moment to find out what personal information you hold and where it goes.",
       "who": [
         "smb",
@@ -398,7 +398,7 @@
         "Privacy impact assessment required before transferring personal information outside Canada, which goes beyond C-27.",
         "Right to an explanation of predictions, recommendations or decisions by automated systems with significant impacts.",
         "Private right of action following a Commission finding of contravention.",
-        "Second reading debate: began in the House (Hansard Nov. 3 and ongoing; debate sat Nov. 30). No vote set as of Dec. 1, 2026."
+        "Second reading debate is under way; the latest sitting recorded on LEGISinfo is November 30, 2026. No committee referral yet."
       ],
       "cite": "Bill C-36, 45th Parl., 1st Sess. Sponsor: Hon. Evan Solomon, Minister of Artificial Intelligence and Digital Innovation. First reading June 15, 2026.",
       "sources": [
@@ -415,7 +415,7 @@
           "https://www.weirfoulds.com/bill-c-36-and-the-future-of-canadas-federal-private-sector-privacy-law-what-has-changed-what-it-means-and-what-to-do-now"
         ]
       ],
-      "checked": "2026-12-01"
+      "checked": "2026-12-29"
     },
     {
       "id": "c34",
@@ -423,9 +423,9 @@
       "type": "legislation",
       "jur": "FED",
       "priority": "watch",
-      "title": "Bill C-34: Safe Social Media Act — committee hearings underway",
-      "what": "A companion to C-36 that sets safety duties for social media platforms and AI chatbot services, including an under-16 account restriction, tools to block and report harmful content, and labelling of AI-generated content. A new Digital Safety Commission would enforce it. The House passed it at second reading on October 29. The Canadian Heritage committee (CHPC) held hearings on November 17 (meeting 53), 19 (meeting 54), 24 (meeting 55), and 26 (meeting 56).",
-      "why": "Most small organizations won't be regulated directly. If you run an online community, app or chatbot used by young people, watch this closely, because age checks raise their own privacy questions.",
+      "title": "Bill C-34: Safe Social Media Act is at committee; briefs due January 11",
+      "what": "A companion to C-36 that sets safety duties for social media platforms and AI chatbot services, including an under-16 account restriction, tools to block and report harmful content, and labelling of AI-generated content. A new Digital Safety Commission would enforce it. It passed second reading in the House on October 29. The Canadian Heritage committee held meetings on it from November 17 to December 8.",
+      "why": "Most small organizations won't be regulated directly. If you run an online community, app or chatbot used by young people, watch this closely, because age checks raise their own privacy questions. You can send the committee a brief until January 11, 2027.",
       "who": [
         "tech"
       ],
@@ -435,7 +435,7 @@
         "Under-16 account restriction can be exempted where the regulator is satisfied sufficient safeguards exist.",
         "Part 2 creates the Digital Safety Commission of Canada with audit, compliance-order and AMP powers.",
         "Privacy angle: accredited researchers get a regulator-supervised, \"privacy-preserving\" route to platform data. Age-assurance methods are left to regulation and guidance.",
-        "Committee meetings held: Nov. 17 (meeting 53), Nov. 19 (meeting 54), Nov. 24 (meeting 55), Nov. 26 (meeting 56). CHPC accepts written briefs of up to 2,000 words. Committee has approved at least 16 hours of witness testimony."
+        "CHPC meetings 53 to 59 ran Nov. 17 to Dec. 8, 2026. Written briefs of up to 2,000 words are due 11:59 p.m. ET on January 11, 2027."
       ],
       "cite": "Bill C-34, 45th Parl., 1st Sess. Introduced June 10, 2026 (Canadian Heritage). Referred to CHPC Oct. 29, 2026.",
       "sources": [
@@ -456,54 +456,51 @@
           "https://www.nationalobserver.com/2026/11/23/news/youth-social-media-ban-committee"
         ]
       ],
-      "checked": "2026-12-01"
+      "checked": "2026-12-29"
     },
     {
       "id": "c22",
       "date": "2026-06-18",
       "type": "legislation",
       "jur": "FED",
-      "priority": "watch",
-      "title": "Bill C-22: lawful access bill — civil society urges Senate amendments",
-      "what": "This bill makes it easier for police and CSIS to get information from online service providers. It passed the House and was studied by the Senate's national security committee, which heard 54 witnesses over 11 hours between November 2 and 23. The committee approved 11 amendments on November 25 and tabled its report on November 26. The bill is now at Senate report stage awaiting a final Senate vote before returning to the House for a government response to the amendments.",
-      "why": "If you provide internet, messaging, hosting or other electronic services, this could create new obligations to respond to requests and keep certain data. Senate amendments are still possible and expected before the December recess.",
+      "priority": "prepare",
+      "title": "Bill C-22: the lawful access law has passed; key parts are not yet in force",
+      "what": "The Lawful Access Act, 2026 received Royal Assent on December 16. It updates how police and CSIS get information from service providers, and lets the government require certain providers to build and keep the ability to respond. The Senate passed 11 amendments; the government accepted some, changed one and rejected others, and the Senate gave way on December 14.",
+      "why": "If you provide telecom, internet, messaging, hosting or other electronic services, use the lead time: work out whether you are covered, what data you hold and how you would handle demands. Part 1 starts June 14, 2027. Part 2 has no start date yet, and much of its detail will come in regulations.",
       "who": [
         "telecom",
         "tech"
       ],
       "stage": 5,
       "expert": [
-        "Part 1 amends the Criminal Code and related statutes: expedited confirmation of subscriber information, clarified authority to examine computer data, and orders for transmission data held by foreign providers.",
-        "Part 2 enacts the Supporting Authorized Access to Information Act, imposing capability obligations on electronic service providers, including possible metadata retention.",
-        "Senate committee (SECD) heard 54 witnesses over 11 hours (Nov. 2–23) and voted on 19 proposed amendments, approving 11. Report tabled November 26, 2026.",
-        "If the Senate passes the bill with amendments, it returns to the House where the government may accept, reject or propose alternatives for each amendment.",
-        "OPC (May 26, 2026) had urged: a closed list of subscriber identifiers, limiting demands to telecom providers, a necessity and proportionality test, protection of encryption, and a carve-out letting providers report to privacy regulators.",
-        "Successor to the lawful-access parts of Bill C-2 (2025)."
+        "S.C. 2026, c. 34. Part 1 (other than s. 39) comes into force on the 180th day after Royal Assent; Part 2 on a day fixed by order of the Governor in Council.",
+        "Part 1 amends the Criminal Code and CSIS Act, including confirmation-of-service demands to telecom providers, subscriber information production orders and faster review of production orders.",
+        "Part 2 enacts the Supporting Authorized Access to Information Act. Regulations may require core providers to retain categories of metadata for up to six months, excluding content.",
+        "Ministerial orders need Intelligence Commissioner approval, can last up to two years and must be necessary and proportional. Providers cannot be required to introduce a systemic vulnerability.",
+        "Accepted Senate changes include: subscriber-information orders must specify the information sought, and a technical advisory committee may be consulted (mandatory for an order if the provider asks).",
+        "Rejected: an express necessity-and-proportionality test for regulations, and an added interpretive provision on weakening electronic protections.",
+        "Parliamentary review during the third year after all provisions are in force."
       ],
-      "cite": "Bill C-22, Lawful Access Act, 2026. Sponsor: Hon. Gary Anandasangaree, Minister of Public Safety. Under study by Senate SECD committee as of Nov. 2026.",
+      "cite": "Lawful Access Act, 2026, S.C. 2026, c. 34 (former Bill C-22).",
       "sources": [
+        [
+          "LEGISinfo: C-22 (Royal Assent Dec. 16)",
+          "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
+        ],
+        [
+          "Lawful Access Act, 2026 (assented text)",
+          "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent"
+        ],
+        [
+          "Senate Debates, Dec. 14, 2026",
+          "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e"
+        ],
         [
           "OPC statement to Senate SECD (Nov. 2, 2026)",
           "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/"
-        ],
-        [
-          "OPC submission to SECU",
-          "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_260526/"
-        ],
-        [
-          "CBC: Commissioner urges Senate to amend C-22",
-          "https://www.cbc.ca/news/politics/senate-bill-c-22-lawful-access-9.7406213"
-        ],
-        [
-          "Michael Geist: three fixes for C-22 (Nov. 2026)",
-          "https://www.michaelgeist.ca/2026/11/three-fixes-for-lawful-access-making-the-case-for-amending-bill-c-22-at-the-senate-national-security-committee/"
-        ],
-        [
-          "openparliament.ca",
-          "https://openparliament.ca/bills/45-1/C-22/"
         ]
       ],
-      "checked": "2026-12-01"
+      "checked": "2026-12-29"
     },
     {
       "id": "c8",
@@ -512,7 +509,7 @@
       "jur": "FED",
       "priority": "prepare",
       "title": "Bill C-8: critical infrastructure cybersecurity law received Royal Assent",
-      "what": "After two earlier attempts, Canada now has a law requiring operators of critical federally regulated systems to run cybersecurity programs and report cyber incidents. It also gives the government new powers over telecom security.",
+      "what": "After two earlier attempts, Canada has passed a law that will require designated operators in critical federally regulated sectors to run cybersecurity programs and report cyber incidents. The new critical-systems duties start only when cabinet brings them into force.",
       "why": "If you are a designated operator, or a vendor to one, expect new contract terms and reporting duties once the details are set by regulation. For everyone else, this is a sign that incident reporting is becoming the norm.",
       "who": [
         "telecom",
@@ -523,16 +520,21 @@
         "Enacts the Critical Cyber Systems Protection Act and amends the Telecommunications Act.",
         "Designated operators in federally regulated critical sectors must establish cybersecurity programs, manage supply-chain risk, and report cybersecurity incidents.",
         "Most operational detail (which operators, reporting windows) depends on orders and regulations; track coming-into-force orders before assuming obligations apply.",
-        "Timeline: introduced June 18, 2025; passed House March 26, 2026; Senate June 4, 2026; Royal Assent June 15, 2026 (S.C. 2026, c. 9)."
+        "Timeline: introduced June 18, 2025; passed House March 26, 2026; Senate June 4, 2026; Royal Assent June 15, 2026 (S.C. 2026, c. 9).",
+        "The Critical Cyber Systems Protection Act part comes into force on a day or days fixed by order of the Governor in Council."
       ],
       "cite": "S.C. 2026, c. 9 (former Bill C-8).",
       "sources": [
+        [
+          "Act as assented (S.C. 2026, c. 9)",
+          "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent"
+        ],
         [
           "openparliament.ca",
           "https://openparliament.ca/bills/45-1/C-8/"
         ]
       ],
-      "checked": "2026-10-04"
+      "checked": "2026-12-29"
     },
     {
       "id": "crimestoppers",
@@ -773,7 +775,7 @@
       "jur": "FED",
       "priority": "watch",
       "title": "Supreme Court has heard Facebook v. Privacy Commissioner; decision pending",
-      "what": "Canada's top court is deciding whether Facebook broke PIPEDA by letting third-party apps access users' data in the Cambridge Analytica affair. The Federal Court of Appeal said it did. The hearing was in March and the judgment is reserved. As of November 24, 2026 no decision has been released.",
+      "what": "Canada's top court is deciding whether Facebook broke PIPEDA by letting third-party apps access users' data in the Cambridge Analytica affair. The Federal Court of Appeal said it did. The hearing was in March and the judgment is reserved. As of December 29, 2026 the docket shows no decision.",
       "why": "The ruling will set the standard for what \"meaningful consent\" means in Canada, which affects how every organization writes privacy notices and terms of service.",
       "who": [
         "biz",
@@ -784,20 +786,20 @@
         "Issues: meaningful consent for disclosures to third-party apps, and safeguards (oversight of third-party apps' practices).",
         "FCA (2024 FCA 140) held that terms clear on their face do not necessarily produce meaningful consent and that Facebook failed to monitor and enforce app developers' practices.",
         "Leave granted June 12, 2025; heard March 19, 2026. Parties filed lock-up undertakings in July 2026.",
-        "Decision still reserved as of November 24, 2026; no release date announced."
+        "The SCC docket still shows the decision reserved as of December 29, 2026."
       ],
       "cite": "Facebook, Inc. v. Privacy Commissioner of Canada, SCC No. 41538.",
       "sources": [
         [
           "SCC case docket",
-          "https://www.scc-csc.gc.ca/cases-dossiers/search-recherche/41538"
+          "https://www.scc-csc.ca/cases-dossiers/search-recherche/41538/"
         ],
         [
           "Bennett Jones preview",
           "https://www.bennettjones.com/Insights/Blogs/2026/03/Privacy-Goes-to-the-Top-Court"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-29"
     },
     {
       "id": "classactions",
@@ -1077,6 +1079,60 @@
         ]
       ],
       "checked": "2026-10-04"
+    },
+    {
+      "id": "bellbreach",
+      "date": "2026-12-17",
+      "type": "regulator",
+      "jur": "FED",
+      "priority": "act",
+      "title": "Privacy Commissioner investigates Bell Canada breach involving reported use of AI",
+      "what": "On December 17 the Commissioner opened an investigation into a November 2026 breach at Bell Canada, where an attacker reportedly used AI tools to get into internal systems. Bell told the OPC about it on November 23 and has begun notifying customers.",
+      "why": "If you are a Bell customer, watch for a notice and be wary of follow-up phishing. Organizations should test whether their safeguards and breach response hold up against faster, automated attacks.",
+      "who": [
+        "telecom",
+        "biz",
+        "public"
+      ],
+      "expert": [
+        "An open investigation: there are no findings, and the OPC has released no further details.",
+        "PIPEDA requires organizations to report breaches posing a real risk of significant harm to the OPC and to notify affected individuals."
+      ],
+      "cite": "OPC news release, Dec. 17, 2026.",
+      "sources": [
+        [
+          "OPC news release (Dec. 17, 2026)",
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/"
+        ]
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "metaaccounts",
+      "date": "2026-12-03",
+      "type": "regulator",
+      "jur": "FED",
+      "priority": "context",
+      "title": "Meta commits to fix how Canadians recover hacked or disabled accounts",
+      "what": "After complaints that people could not get answers about hacked or disabled Facebook and Instagram accounts, Meta signed a compliance letter with the Privacy Commissioner. It will make appeal and recovery routes easier to find, give more reasons for suspensions, let people check appeal status and report progress to the OPC.",
+      "why": "A sign that account access and recovery can become a privacy compliance issue. Make sure people can reach you, and get a timely answer, when they are locked out of accounts holding their information.",
+      "who": [
+        "tech",
+        "biz",
+        "public"
+      ],
+      "expert": [
+        "PIPEDA investigation; most appeal decisions are to be communicated within 15 days once users supply the required information.",
+        "The investigation stays open until the Commissioner is satisfied the commitments are met."
+      ],
+      "cite": "OPC news release, Dec. 3, 2026.",
+      "sources": [
+        [
+          "OPC news release (Dec. 3, 2026)",
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/"
+        ]
+      ],
+      "checked": "2026-12-29"
     }
   ]
 }
