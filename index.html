@@ -78,8 +78,7 @@ input[type=search]{flex:1 1 220px;min-width:0}
 
 /* item */
 .item{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:16px 18px 14px;border-left:5px solid var(--c);min-width:0}
-.item[data-p="act"]{--c:var(--act);--cs:var(--act-soft)}
-.item[data-p="prepare"]{--c:var(--prep);--cs:var(--prep-soft)}
+.item{--c:var(--rule);--cs:transparent}
 .item[data-p="watch"]{--c:var(--watch);--cs:var(--watch-soft)}
 .item[data-p="context"]{--c:var(--ctx);--cs:var(--ctx-soft)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12.5px;color:var(--ink-2)}
@@ -182,8 +181,6 @@ footer{margin-top:40px;border-top:1px solid var(--rule);padding-top:16px;font-si
       <section class="panel" aria-labelledby="leg-h">
         <h2 id="leg-h">How to read the labels</h2>
         <div class="legend">
-          <div><span class="pri" style="--c:var(--act);--cs:var(--act-soft);background:var(--act-soft);color:var(--act)">Act now</span><span>Applies today. Check your own practices.</span></div>
-          <div><span class="pri" style="background:var(--prep-soft);color:var(--prep)">Prepare</span><span>Coming. Plan and budget for it.</span></div>
           <div><span class="pri" style="background:var(--watch-soft);color:var(--watch)">Watch</span><span>Pending. The outcome could change the rules.</span></div>
           <div><span class="pri" style="background:var(--ctx-soft);color:var(--ctx)">Context</span><span>Background that explains where things are heading.</span></div>
         </div>
@@ -206,8 +203,7 @@ fetch('scan.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Erro
 function start(data){
   var TYPES = {legislation:'Legislation', regulator:'Regulator decisions', guidance:'Guidance', case:'Case law', policy:'Policy & announcements', consultation:'Consultations'};
   var JUR = {FED:'Federal', QC:'Quebec', BC:'British Columbia', AB:'Alberta', ON:'Ontario', MULTI:'Multi-jurisdiction'};
-  var PRI = {act:'Act now', prepare:'Prepare', watch:'Watch', context:'Context'};
-  var PRI_ORDER = {act:0, prepare:1, watch:2, context:3};
+  var PRI = {watch:'Watch', context:'Context'};
   var AUD = {smb:'Small business & solo', biz:'Larger business', public:'Public sector', health:'Health', tech:'Tech, AI & platforms', telecom:'Telecom & critical infrastructure'};
   var state = {types:new Set(), jurs:new Set(), aud:'', q:'', expert:false};
   try { var saved = JSON.parse(localStorage.getItem('cps-view')||'{}'); if (saved.aud) state.aud = saved.aud; if (saved.expert) state.expert = true; } catch(e){}
@@ -253,8 +249,8 @@ function start(data){
     var who = (i.who||[]).map(function(a){return '<span>'+esc(AUD[a])+'</span>';}).join('');
     var src = (i.sources||[]).map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+' ↗</a>';}).join('');
     var ex = (i.expert||[]).map(function(x){return '<li>'+esc(x)+'</li>';}).join('');
-    return '<article class="item" data-p="'+i.priority+'" id="'+i.id+'">'
-      + '<div class="meta"><span class="pri">'+PRI[i.priority]+'</span><span class="jur">'+esc(i.jur)+'</span><span class="tag">'+esc(TYPES[i.type])+'</span><span class="mono">'+(i.dateText||fmt(i.date))+'</span></div>'
+    return '<article class="item" data-p="'+(i.priority||'')+'" id="'+i.id+'">'
+      + '<div class="meta">'+(PRI[i.priority]?'<span class="pri">'+PRI[i.priority]+'</span>':'')+'<span class="jur">'+esc(i.jur)+'</span><span class="tag">'+esc(TYPES[i.type])+'</span><span class="mono">'+(i.dateText||fmt(i.date))+'</span></div>'
       + '<h3>'+esc(i.title)+'</h3>'
       + '<p class="what">'+esc(i.what)+'</p>'
       + '<p class="why"><b>Why it matters: </b>'+esc(i.why)+'</p>'
@@ -272,8 +268,8 @@ function start(data){
       if (state.aud && (i.who||[]).indexOf(state.aud)<0) return false;
       if (state.q){ var hay=(i.title+' '+i.what+' '+i.why+' '+(i.expert||[]).join(' ')+' '+i.cite).toLowerCase(); if (hay.indexOf(state.q)<0) return false; }
       return true;
-    }).sort(function(a,b){ return PRI_ORDER[a.priority]-PRI_ORDER[b.priority] || b.date.localeCompare(a.date); });
-    el('count').textContent = list.length===data.items.length ? 'Showing all '+list.length+' items, most urgent first' : 'Showing '+list.length+' of '+data.items.length+' items';
+    }).sort(function(a,b){ return b.date.localeCompare(a.date); });
+    el('count').textContent = list.length===data.items.length ? 'Showing all '+list.length+' items, newest first' : 'Showing '+list.length+' of '+data.items.length+' items';
     el('feed').innerHTML = list.length ? list.map(card).join('') : '<div class="empty">Nothing matches these filters. Clear a filter or try a different search word.</div>';
   }
 

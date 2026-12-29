@@ -22,7 +22,7 @@ When Kate asks to "update the scan" (or similar), follow the routine below.
    - Federal government: ISED (AI and privacy policy), Treasury Board (Privacy Act modernization), Canada Gazette for regulations.
    - News: The Globe and Mail (Canadian technology, politics and business coverage) and The Washington Post (US tech coverage that affects Canadian privacy). Use them to spot developments; both are paywalled and may not load, so search for the same story elsewhere. Cite the primary source where one exists.
    - The full list of monitored sources is in `SOURCES.md`; keep it current if you start checking a new source.
-2. **Decide what belongs.** Include only what a busy privacy professional would need to know. Prefer primary sources; use law-firm or news summaries only when no primary source is published, and say so.
+2. **Decide what belongs.** Include only what a busy privacy professional would need to know. Prefer primary sources; use law-firm or news summaries only when no primary source is published, and say so. **At most 20 items.** If a new item would make 21, remove the least useful one and tell Kate which.
 3. **Edit `scan.json`:**
    - Add new items; update `stage`, text and `checked` on changed items.
    - Move resolved items out of `watch` (e.g., when the SCC releases its Facebook decision, add a case-law item and remove the watch entry).
@@ -38,10 +38,10 @@ When Kate asks to "update the scan" (or similar), follow the routine below.
 | field | meaning |
 |---|---|
 | `id` | short unique slug |
-| `date` | ISO date of the development (YYYY-MM-DD); `dateText` optional display override (e.g. "Jan 2026") when only the month is known |
+| `date` | ISO date of the latest major development (YYYY-MM-DD), because the page sorts newest first; `dateText` optional display override (e.g. "Jan 2026") when only the month is known |
 | `type` | `legislation` · `regulator` · `guidance` · `case` · `policy` · `consultation` |
 | `jur` | `FED` · `QC` · `BC` · `AB` · `ON` · `MULTI` (add new codes to the `JUR` map in index.html if needed) |
-| `priority` | `act` (applies now, check your practices) · `prepare` (coming, plan for it) · `watch` (pending, could change the rules) · `context` (background) |
+| `priority` | optional label: `watch` (pending, could change the rules) or `context` (background). Leave it out otherwise; do not use `act` or `prepare` |
 | `title` | plain-language headline |
 | `what` | what happened, 2–3 plain sentences |
 | `why` | why it matters to the reader, and what to do |
@@ -59,4 +59,5 @@ When Kate asks to "update the scan" (or similar), follow the routine below.
 - Never state a bill is law until Royal Assent; never state a law applies until it is in force.
 - Cite precisely (statute and section, finding number, neutral citation). If a detail can't be verified, leave it out or say it is unconfirmed.
 - Paraphrase sources; keep any direct quote under 15 words.
+- Keep the AI-generated notice at the top of the page.
 - Keep the "AI-assisted" and "Not legal advice" footer notes.

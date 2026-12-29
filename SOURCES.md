@@ -61,6 +61,12 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
 - **Privacy Commissioner investigates Bell Canada breach involving reported use of AI** · FED · 2026-12-17 · last checked 2026-12-29
   - Citation: OPC news release, Dec. 17, 2026.
   - [OPC news release (Dec. 17, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/)
+- **Bill C-22: the lawful access law has passed; key parts are not yet in force** · FED · 2026-12-16 · last checked 2026-12-29
+  - Citation: Lawful Access Act, 2026, S.C. 2026, c. 34 (former Bill C-22).
+  - [LEGISinfo: C-22 (Royal Assent Dec. 16)](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+  - [Lawful Access Act, 2026 (assented text)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent)
+  - [Senate Debates, Dec. 14, 2026](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e)
+  - [OPC statement to Senate SECD (Nov. 2, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/)
 - **Meta commits to fix how Canadians recover hacked or disabled accounts** · FED · 2026-12-03 · last checked 2026-12-29
   - Citation: OPC news release, Dec. 3, 2026.
   - [OPC news release (Dec. 3, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/)
@@ -73,23 +79,11 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - [Cyber Centre update (Dec. 3, 2026)](https://www.cyber.gc.ca/en/news-events/update-canadas-cyber-security-environment)
   - [CTV News (Dec. 1, 2026)](https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/)
   - [OPC: breach reporting under the Privacy Act](https://www.priv.gc.ca/en/privacy-and-transparency-at-the-opc/proactive-disclosure/opc-parl-bp/ethi_20260507/is_ethi_20260507/)
-- **Privacy Commissioner advises Parliament: privacy protections in AI reduce harms to vulnerable groups** · FED · 2026-11-25 · last checked 2026-12-01
-  - Citation: OPC news release, Nov. 30, 2026; Letter to FEWO, Nov. 25, 2026.
-  - [OPC news release (Nov. 30, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/)
-  - [OPC letter to FEWO (Nov. 25, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/)
 - **Privacy Commissioner to consult on surveillance pricing guidance** · FED · 2026-11-23 · last checked 2026-12-29
   - Citation: OPC news release, Nov. 23, 2026; PIPEDA, S.C. 2000, c. 5.
   - [OPC news release (Nov. 23, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261123/)
   - [CTV News](https://www.ctvnews.ca/canada/article/privacy-commissioner-says-transparency-on-surveillance-pricing-needed/)
   - [Global News](https://globalnews.ca/news/12163118/surveillance-pricing-awareness-privacy-commissioner/)
-- **Global Privacy Assembly adopts agentic AI resolution; Canada's Commissioner chairs** · FED · 2026-11-19 · last checked 2026-11-24
-  - Citation: OPC news release, Nov. 19, 2026; OPC remarks, Nov. 18, 2026.
-  - [OPC news release (Nov. 19, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_gpa_261119/)
-  - [OPC remarks to GPA/IAPP (Nov. 18, 2026)](https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2026/sp-d_20261118/)
-- **OPC publishes smart device privacy research from seven funded projects** · FED · 2026-11-06 · last checked 2026-11-24
-  - Citation: OPC, Contributions Program 2025-2026 final reports (released Nov. 6, 2026).
-  - [Lexpert summary](https://www.lexpert.ca/news/technology-law/canadian-privacy-commissioner-funds-projects-for-smart-device-data-collection-protection-research/393271)
-  - [OPC Contributions Program page](https://www.priv.gc.ca/en/opc-actions-and-decisions/research/funding-for-privacy-research-and-knowledge-translation/cp_bg)
 - **Budget 2026 funds the new Digital Safety and Data Protection Commission** · FED · 2026-11-05 · last checked 2026-11-24
   - Citation: Budget 2026, Chapter 5 (tabled Nov. 5, 2026).
   - [Budget 2026, Chapter 5](https://budget.canada.ca/2026/report-rapport/chap5-en.html)
@@ -111,9 +105,6 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - [CAI: Court of Québec upholds order (French)](https://www.cai.gouv.qc.ca/actualites/clearview-ai-lordonnance-de-la-commission-confirmee-par-la-cour-du-quebec)
   - [Court of Québec decision (SOQUIJ)](https://citoyens.soquij.qc.ca/ID=2116516489BD92D6D9A6133652EEF32B)
   - [CTV News](https://www.ctvnews.ca/vancouver/article/clearview-ai-loses-bc-appeal-of-findings-over-facial-recognition-privacy-breaches/)
-- **WestJet breach investigation closed after airline tightens security** · FED · 2026-10-14 · last checked 2026-10-22
-  - Citation: OPC news release, Oct. 14, 2026.
-  - [OPC news release (Oct. 14, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261014/)
 - **Recording customer calls: OPC updates guidance and treats voiceprints as sensitive biometrics** · FED · 2026-10-08 · last checked 2026-10-22
   - Citation: OPC, Recording of customer telephone calls (updated Oct. 8, 2026).
   - [OPC news release (Oct. 8, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261008/)
@@ -122,24 +113,12 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - Citation: CAI, rapport quinquennal 2026, ss. 2.1.1 and 2.2; CAI news item, Oct. 1, 2026.
   - [CAI: consent (français)](https://www.cai.gouv.qc.ca/actualites/evolution-des-technologies-reflechir-au-role-du-consentement)
   - [CAI: five-year report (français)](https://www.cai.gouv.qc.ca/actualites/publication-du-rapport-quinquennal-2026-de-la-commission)
-- **BC commissioner publishes identity theft guidance for organizations and individuals** · BC · 2026-08-31 · last checked 2026-10-04
-  - Citation: OIPC BC news release, Aug. 31, 2026.
-  - [OIPC BC news](https://oipc.bc.ca/documents/news-releases/3228)
-- **Ontario updates its privacy impact assessment guide for public institutions** · ON · 2026-08-13 · last checked 2026-10-04
-  - Citation: IPC Ontario, Planning for Success: Privacy Impact Assessment Guide (Aug. 2026).
-  - [IPC Ontario guide](https://www.ipc.on.ca/en/resources/planning-success-privacy-impact-assessment-guide-ontarios-public-institutions)
 - **Federal Privacy Act modernization: Commissioner backs Treasury Board proposals** · FED · 2026-08-06 · last checked 2026-10-22
   - Citation: OPC submission to Treasury Board Secretariat, Aug. 6, 2026.
   - [OPC news release](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260806/)
 - **AI transparency consultation closed September 23; results not yet published** · FED · 2026-07-23 · last checked 2026-11-24
   - Citation: ISED consultation, July 23 – Sept. 23, 2026.
   - [ISED announcement](https://www.canada.ca/en/innovation-science-economic-development/news/2026/07/government-of-canada-launches-public-consultation-on-ai-transparency.html)
-- **Bill C-22: the lawful access law has passed; key parts are not yet in force** · FED · 2026-06-18 · last checked 2026-12-29
-  - Citation: Lawful Access Act, 2026, S.C. 2026, c. 34 (former Bill C-22).
-  - [LEGISinfo: C-22 (Royal Assent Dec. 16)](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
-  - [Lawful Access Act, 2026 (assented text)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent)
-  - [Senate Debates, Dec. 14, 2026](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e)
-  - [OPC statement to Senate SECD (Nov. 2, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/)
 - **Bill C-36: a new federal private-sector privacy law is before Parliament** · FED · 2026-06-15 · last checked 2026-12-29
   - Citation: Bill C-36, 45th Parl., 1st Sess. Sponsor: Hon. Evan Solomon, Minister of Artificial Intelligence and Digital Innovation. First reading June 15, 2026.
   - [LEGISinfo: Bill C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
@@ -155,15 +134,6 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - [CHPC study page (briefs)](https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976)
   - [Government backgrounder](https://www.canada.ca/en/canadian-heritage/news/2026/06/government-of-canada-introduces-legislation-to-combat-online-harms-particularly-those-impacting-children.html)
   - [National Observer: committee testimony (Nov. 23, 2026)](https://www.nationalobserver.com/2026/11/23/news/youth-social-media-ban-committee)
-- **Privacy class actions: courts keep screening out weak claims, but Quebec and BC remain open doors** · MULTI · 2026-06-04 · last checked 2026-10-04
-  - Citation: See cases listed. Roundups: Bennett Jones (June 2026), McCarthy Tétrault (May 2026).
-  - [McCarthy Tétrault roundup](https://www.mccarthy.ca/en/insights/publications/data-breach-class-actions-key-developments-and-emerging-risks-2026-privacy-breach-insights-part-2)
-- **National AI strategy commits to a fundamental right to privacy in law** · FED · 2026-06-04 · last checked 2026-10-04
-  - Citation: Launched June 4, 2026, by PM Carney and Minister Solomon.
-  - [Gowling WLG summary](https://gowlingwlg.com/en/insights-resources/articles/2026/canada-launches-ai-for-all-national-artificial-intelligence-strategy)
-- **Complaints to the federal Privacy Commissioner more than doubled** · FED · 2026-06-04 · last checked 2026-10-04
-  - Citation: OPC Annual Report to Parliament 2025-2026, released June 4, 2026.
-  - [OPC news release](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260604/)
 - **PowerSchool breach: commissioners fault school boards for weak vendor oversight** · MULTI · 2026-05-12 · last checked 2026-10-04
   - Citation: Ontario IPC and Alberta OIPC reports (Nov. 18, 2025); NL OIPC Report P-2026-001.
   - [NL OIPC release](https://www.gov.nl.ca/releases/2026/oipc/0512n01/)
@@ -172,23 +142,12 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - Citation: Joint investigation of OpenAI OpCo, LLC (OPC, CAI, OIPC BC, OIPC AB), May 6, 2026. Complaint opened April 4, 2023.
   - [Commissioner's statement](https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2026/s-d_260506/)
   - [CAI (français)](https://www.cai.gouv.qc.ca/actualites/resultats-enquete-conjointe-sur-openai-chatgpt)
-- **Children's privacy: global sweep finds most age checks easy to bypass** · MULTI · 2026-03-25 · last checked 2026-10-22
-  - Citation: GPEN sweep results announced March 25, 2026; OPC, What We Heard report on the Children's Privacy Code consultation (2026).
-  - [OPC consultation report](https://www.priv.gc.ca/en/about-the-opc/what-we-do/consultations/completed-consultations/consultation-children-code/report_children-code_2026/)
-  - [Carters summary of the sweep](https://www.carters.ca/?p=15717)
 - **Supreme Court has heard Facebook v. Privacy Commissioner; decision pending** · FED · 2026-03-19 · last checked 2026-12-29
   - Citation: Facebook, Inc. v. Privacy Commissioner of Canada, SCC No. 41538.
   - [SCC case docket](https://www.scc-csc.ca/cases-dossiers/search-recherche/41538/)
   - [Bennett Jones preview](https://www.bennettjones.com/Insights/Blogs/2026/03/Privacy-Goes-to-the-Top-Court)
-- **Loblaw kept PC Optimum shopping histories after accounts were deleted** · FED · 2026-03-05 · last checked 2026-10-04
-  - Citation: OPC, investigation of complaints regarding the PC Optimum program (news release March 5, 2026).
-  - [OPC news release](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260305/)
-- **Ontario guidance on AI scribes in health care** · ON · Jan 2026 · last checked 2026-10-04
-  - Citation: IPC Ontario, AI Scribes: Key Considerations for the Health Sector (January 2026), under PHIPA.
-  - [Baker McKenzie analysis](https://www.bakermckenzie.com/en/insight/publications/2026/03/canada-ontario-ai-scribe-guidance-signals-emerging-regulatory-baseline)
-  - [IPC Ontario](https://www.ipc.on.ca/)
 
-_32 items, 65 unique source links._
+_20 items, 48 unique source links._
 <!-- cited:end -->
 
 ## 3. Update log
@@ -204,3 +163,4 @@ _32 items, 65 unique source links._
 | 2026-11-24 | LEGISinfo (C-36, C-34, C-22), CHPC committee page, OPC news, BC OIPC, Ontario IPC, Alberta OIPC, SCC docket, CTV / Global News coverage | Surveillance pricing guidance (Nov. 23); GPA agentic AI resolution (Nov. 19); Smart devices research (Nov. 6) | C-34 meetings 53–55; C-36 second reading debate begun; C-22 at Senate SECD; brief rewritten | — |
 | 2026-12-01 | LEGISinfo (C-22, C-34, C-36), OPC news releases, CTV News / CBC / Global News, Ontario IPC, openparliament.ca | AI-enabled federal cyberattack (fedcyber2026); OPC AI and vulnerable groups submission (aivulnerable); Ontario IPC MoT breach RROSH guidance (onmotbreach) | C-22 stage updated to 5 (Senate report stage, 11 amendments approved Nov. 25, report tabled Nov. 26); C-34 meeting 56 (Nov. 26) added; C-36 debate Nov. 30 noted; brief rewritten around cyberattack, C-22 amendments, AI-vulnerable guidance, Children's Code deadline; watch list updated | — |
 | 2026-12-29 | LEGISinfo (C-22, C-34, C-36, bill list), Act texts (C-22, C-8), Senate Debates Dec. 14, CHPC study page, SCC docket 41538, OPC releases (Dec. 3, 17), Global Affairs Canada, Cyber Centre, Ontario IPC and CAI news lists | Bell Canada breach investigation (Dec. 17); Meta account-recovery commitment (Dec. 3) | C-22 Royal Assent (S.C. 2026, c. 34) and commencement; federal breach figures, and military portal corrected to no data breach; removed wrong statement that the Privacy Act requires breach reporting; C-34 committee and Jan. 11 brief deadline; C-36 and SCC re-verified; C-8 critical-systems duties marked not yet in force by statute; surveillance pricing source link; brief and watch list rewritten | Watch: C-22 Senate third reading (resolved) |
+| 2026-12-29 | Format change, no new source checks | — | Scan limited to 20 items; "Act now" and "Prepare" labels removed; items now sorted newest first; C-22 dated to Royal Assent (Dec 16) | 12 items: aivulnerable, gpa2026, smartdevices, westjet, loblaw, children, classactions, aistrategy, onscribes, onpia, bcidtheft, opcar |

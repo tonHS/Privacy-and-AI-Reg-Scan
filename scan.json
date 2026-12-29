@@ -104,7 +104,6 @@
       "date": "2026-11-25",
       "type": "regulator",
       "jur": "FED",
-      "priority": "act",
       "title": "AI-enabled intrusions on federal networks: export-permit breach affected about 4,600",
       "what": "The government reported unauthorized activity on federal networks that appears to involve AI-enabled tools. Global Affairs Canada found on November 25 that its export-permit system (NEXCOL) was breached; service was restored November 28. It says about 4,600 individuals or organizations and about 125,000 documents were affected, and that it has contacted them. The Cyber Centre said on December 3 that no other incidents had compromised data.",
       "why": "If you have applied for export or import permits, check for a notice from Global Affairs Canada. Every organization should assume attackers can now move faster: review patching, access controls and breach response.",
@@ -140,44 +139,10 @@
       "checked": "2026-12-29"
     },
     {
-      "id": "aivulnerable",
-      "date": "2026-11-25",
-      "type": "guidance",
-      "jur": "FED",
-      "priority": "prepare",
-      "title": "Privacy Commissioner advises Parliament: privacy protections in AI reduce harms to vulnerable groups",
-      "what": "On November 25 the Privacy Commissioner submitted advice to the House Standing Committee on the Status of Women (FEWO), which is studying AI's impact on women, girls, and 2SLGBTQIA+ individuals. Commissioner Dufresne argued that building privacy protections into AI tools—privacy by design—can reduce three main categories of harm: AI bias, AI-generated inferences, and synthetic content including deepfakes. A news release followed on November 30.",
-      "why": "The submission reinforces that existing privacy law already applies to AI decisions affecting equity-deserving groups. If you use AI for decisions about individuals—hiring, risk scoring, content curation—you need meaningful consent and must be able to justify that the purpose is appropriate. This is not new law, but it signals where the Commissioner will look.",
-      "who": [
-        "tech",
-        "biz",
-        "health"
-      ],
-      "expert": [
-        "Commissioner Dufresne's three-pillar framework: privacy as a fundamental right; privacy supporting innovation and the public interest; privacy as an accelerator of trust.",
-        "Three risk categories flagged: (1) AI bias — systems trained on historical data may entrench discrimination; (2) AI-generated inferences — combining innocuous data points to draw sensitive conclusions; (3) synthetic content — deepfakes can cause reputational and safety harm, disproportionately affecting women.",
-        "Submission presented to FEWO on November 25, 2026; news release issued November 30. Full letter published on the OPC website.",
-        "Operative framework is PIPEDA Schedule 1, Principles 4.2 (limiting collection and use), 4.3 (consent), and 4.9.1 (accuracy), read together with the Commissioner's existing AI guidance."
-      ],
-      "cite": "OPC news release, Nov. 30, 2026; Letter to FEWO, Nov. 25, 2026.",
-      "sources": [
-        [
-          "OPC news release (Nov. 30, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/"
-        ],
-        [
-          "OPC letter to FEWO (Nov. 25, 2026)",
-          "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261125/"
-        ]
-      ],
-      "checked": "2026-12-01"
-    },
-    {
       "id": "onmotbreach",
       "date": "2026-11-27",
       "type": "guidance",
       "jur": "ON",
-      "priority": "act",
       "title": "Ontario IPC publishes Ministry of Transportation breach guidance on the RROSH threshold",
       "what": "On November 27 the Ontario Information and Privacy Commissioner published a resource using the Ministry of Transportation as a case study for assessing whether a privacy breach meets the \"real risk of significant harm\" (RROSH) threshold that triggers mandatory reporting under FIPPA and notification of affected individuals.",
       "why": "If you are an Ontario public institution, this is the clearest walkthrough available of how the IPC will evaluate whether your breach requires you to report and notify. Use it to test your own breach-response procedures.",
@@ -205,7 +170,6 @@
       "date": "2026-11-23",
       "type": "guidance",
       "jur": "FED",
-      "priority": "prepare",
       "title": "Privacy Commissioner to consult on surveillance pricing guidance",
       "what": "On November 23, the Privacy Commissioner appeared before the House Standing Committee on Access to Information, Privacy and Ethics (ETHI), which is studying the use of AI in algorithmic pricing. Commissioner Dufresne said his office will launch a public consultation in the coming weeks on how existing privacy law applies to personalized (surveillance) pricing, to be followed by formal guidance.",
       "why": "If you set prices based on individual customers' data, you need meaningful consent and must use the data for purposes a reasonable person would consider appropriate. Guidance will clarify the OPC's expectations under PIPEDA before C-36 brings tougher rules.",
@@ -238,76 +202,10 @@
       "checked": "2026-12-29"
     },
     {
-      "id": "gpa2026",
-      "date": "2026-11-19",
-      "type": "guidance",
-      "jur": "FED",
-      "priority": "prepare",
-      "title": "Global Privacy Assembly adopts agentic AI resolution; Canada's Commissioner chairs",
-      "what": "At its 48th annual conference in Brussels on November 18-19, the Global Privacy Assembly (over 130 data protection and privacy authorities) adopted a four-year strategic plan (2027-2030) and four resolutions: privacy-protective agentic AI (sponsored by Canada), AI in education, privacy-enhancing technologies, and financial crime prevention. Commissioner Dufresne chairs the GPA.",
-      "why": "The agentic AI resolution sets out global expectations for how privacy authorities will approach AI agents. Canadian and international regulators are aligning on this; expect the OPC to publish guidance for Canadian organizations using or deploying agentic AI.",
-      "who": [
-        "tech",
-        "biz"
-      ],
-      "expert": [
-        "GPA resolution on agentic AI: adopted in Closed Session, November 19, 2026. Full text to be published on the GPA website; details not yet publicly confirmed.",
-        "Strategic plan 2027-2030: technology's privacy impacts, vulnerable populations (especially children), and trusted data flows.",
-        "Commissioner Dufresne is current GPA Chair; also met with EDPB, Asia Pacific Privacy Authorities Forum, and G7 Data Protection Authorities.",
-        "Aligns with the OPC's domestic Children's Privacy Code and the AI transparency consultation results, still not published."
-      ],
-      "cite": "OPC news release, Nov. 19, 2026; OPC remarks, Nov. 18, 2026.",
-      "sources": [
-        [
-          "OPC news release (Nov. 19, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_gpa_261119/"
-        ],
-        [
-          "OPC remarks to GPA/IAPP (Nov. 18, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2026/sp-d_20261118/"
-        ]
-      ],
-      "checked": "2026-11-24"
-    },
-    {
-      "id": "smartdevices",
-      "date": "2026-11-06",
-      "type": "guidance",
-      "jur": "FED",
-      "priority": "prepare",
-      "title": "OPC publishes smart device privacy research from seven funded projects",
-      "what": "On November 6 the OPC released results from seven 2025-2026 Contributions Program projects on the theme \"Connected but exposed: exploring smart devices and privacy.\" Research covers teens and young adults aged 16-24, women's health (FemTech) apps, health-related machine listening, and connected vehicles.",
-      "why": "If you build or sell smart devices, connected apps or health tech, this research signals what the OPC and courts will expect: clear disclosure, meaningful consent, and minimal collection. It is a preview of enforcement and guidance priorities.",
-      "who": [
-        "tech",
-        "smb",
-        "health"
-      ],
-      "expert": [
-        "Seven projects funded under the OPC Contributions Program 2025-2026. Reports published November 6, 2026.",
-        "Topics include: privacy challenges for 16-24-year-olds with smart devices; FemTech app privacy implications; health-related machine listening; connected vehicle data.",
-        "Contributions Program research informs OPC guidance and enforcement priorities; it is not itself binding.",
-        "PIPEDA Schedule 1, Principle 4.4 (limiting collection) and 4.3 (consent) are the operative framework."
-      ],
-      "cite": "OPC, Contributions Program 2025-2026 final reports (released Nov. 6, 2026).",
-      "sources": [
-        [
-          "Lexpert summary",
-          "https://www.lexpert.ca/news/technology-law/canadian-privacy-commissioner-funds-projects-for-smart-device-data-collection-protection-research/393271"
-        ],
-        [
-          "OPC Contributions Program page",
-          "https://www.priv.gc.ca/en/opc-actions-and-decisions/research/funding-for-privacy-research-and-knowledge-translation/cp_bg"
-        ]
-      ],
-      "checked": "2026-11-24"
-    },
-    {
       "id": "childcode",
       "date": "2026-10-20",
       "type": "guidance",
       "jur": "FED",
-      "priority": "prepare",
       "title": "Federal Privacy Commissioner launches Canada's first Children's Privacy Code",
       "what": "The OPC published a Children's Privacy Code setting out what it expects from organizations that handle children's and teens' personal information, such as websites and apps. Location tracking, public profiles and third-party sharing should be off by default, and children should not be profiled for targeted advertising. Comments are open until January 20, 2027, and the Code may change after that.",
       "why": "If young people are likely to use your website, app or service, compare your settings and data practices against the Code now. It tells you how the Commissioner will read PIPEDA's existing rules when kids are involved, and C-36 would treat children's information as sensitive.",
@@ -376,7 +274,6 @@
       "date": "2026-06-15",
       "type": "legislation",
       "jur": "FED",
-      "priority": "prepare",
       "title": "Bill C-36: a new federal private-sector privacy law is before Parliament",
       "what": "The government has tabled the Protecting Privacy and Consumer Data Act. It would replace the privacy part of PIPEDA, the law most Canadian businesses follow today. It was introduced in June and is still at second reading in the House; the last debate was November 30.",
       "why": "If it passes, privacy mistakes could cost real money. The new commission could impose penalties of up to $10 million or 3% of worldwide revenue, and the most serious offences carry fines of up to $25 million or 5%. People could also sue after a regulator finds a violation. Nothing changes for you yet, but this is the moment to find out what personal information you hold and where it goes.",
@@ -460,10 +357,9 @@
     },
     {
       "id": "c22",
-      "date": "2026-06-18",
+      "date": "2026-12-16",
       "type": "legislation",
       "jur": "FED",
-      "priority": "prepare",
       "title": "Bill C-22: the lawful access law has passed; key parts are not yet in force",
       "what": "The Lawful Access Act, 2026 received Royal Assent on December 16. It updates how police and CSIS get information from service providers, and lets the government require certain providers to build and keep the ability to respond. The Senate passed 11 amendments; the government accepted some, changed one and rejected others, and the Senate gave way on December 14.",
       "why": "If you provide telecom, internet, messaging, hosting or other electronic services, use the lead time: work out whether you are covered, what data you hold and how you would handle demands. Part 1 starts June 14, 2027. Part 2 has no start date yet, and much of its detail will come in regulations.",
@@ -507,7 +403,6 @@
       "date": "2026-06-15",
       "type": "legislation",
       "jur": "FED",
-      "priority": "prepare",
       "title": "Bill C-8: critical infrastructure cybersecurity law received Royal Assent",
       "what": "After two earlier attempts, Canada has passed a law that will require designated operators in critical federally regulated sectors to run cybersecurity programs and report cyber incidents. The new critical-systems duties start only when cabinet brings them into force.",
       "why": "If you are a designated operator, or a vendor to one, expect new contract terms and reporting duties once the details are set by regulation. For everyone else, this is a sign that incident reporting is becoming the norm.",
@@ -541,7 +436,6 @@
       "date": "2026-10-27",
       "type": "regulator",
       "jur": "MULTI",
-      "priority": "act",
       "title": "Crime Stoppers tip breach: federal and BC commissioners investigate",
       "what": "The federal Privacy Commissioner opened an investigation into Navigate360, the US company that runs the tip platform used by Crime Stoppers programs across Canada, after a breach reported to involve more than 1.5 million tips. BC's commissioner is separately examining BC Crime Stoppers. The federal and Ontario commissioners say they cannot formally investigate Crime Stoppers itself.",
       "why": "Two lessons. First, outsourcing a system does not outsource the risk: check what your vendors' security and breach terms actually say. Second, there is a gap: PIPEDA generally does not cover non-profits outside commercial activity, so many charities fall outside federal privacy law unless a provincial law applies.",
@@ -577,38 +471,10 @@
       "checked": "2026-11-24"
     },
     {
-      "id": "westjet",
-      "date": "2026-10-14",
-      "type": "regulator",
-      "jur": "FED",
-      "priority": "act",
-      "title": "WestJet breach investigation closed after airline tightens security",
-      "what": "The federal Privacy Commissioner closed its investigation into the 2025 cyberattack on WestJet, which affected more than five million customers and employees. WestJet signed a compliance letter in July 2026 and has now shown it met its commitments.",
-      "why": "The fixes show what regulators expect after a breach: stronger multi-factor authentication, tighter access controls, staff security awareness and an outside review of the new measures. Engaging early with the OPC can resolve a case faster.",
-      "who": [
-        "biz",
-        "smb"
-      ],
-      "expert": [
-        "Resolved through a compliance letter (signed July 2026) rather than a report of findings; the release does not say whether the complaint was well-founded.",
-        "Commitments: stronger MFA, tighter identity and access management, improved security awareness, and an external security firm's assessment shared with the OPC with a plan for any further recommendations.",
-        "PIPEDA, Principle 4.7 (safeguards)."
-      ],
-      "cite": "OPC news release, Oct. 14, 2026.",
-      "sources": [
-        [
-          "OPC news release (Oct. 14, 2026)",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261014/"
-        ]
-      ],
-      "checked": "2026-10-22"
-    },
-    {
       "id": "voiceprints",
       "date": "2026-10-08",
       "type": "guidance",
       "jur": "FED",
-      "priority": "act",
       "title": "Recording customer calls: OPC updates guidance and treats voiceprints as sensitive biometrics",
       "what": "The OPC updated its guidance for organizations that record customer calls. It now addresses voiceprints, the voice characteristics that can identify a person, and treats them as sensitive biometric information that may require meaningful consent.",
       "why": "If you record calls, or use voice authentication or call analytics, check your notices and consent. The rules apply whoever starts the call, and to call centres or telemarketers working for you.",
@@ -640,7 +506,6 @@
       "date": "2026-05-06",
       "type": "regulator",
       "jur": "MULTI",
-      "priority": "act",
       "title": "OpenAI breached Canadian privacy law in building ChatGPT, four commissioners find",
       "what": "The federal, Quebec, BC and Alberta privacy commissioners jointly found that OpenAI collected too much personal information to train ChatGPT, including sensitive information, without proper consent, and that people could not easily access, correct or delete it. OpenAI agreed to limit personal information used to train new models.",
       "why": "If you build or buy AI tools, regulators expect you to know what personal data went into them, to be able to fix inaccurate outputs about people, and to honour access and deletion requests. \"It was on the internet\" does not answer those questions.",
@@ -672,7 +537,6 @@
       "date": "2026-10-16",
       "type": "case",
       "jur": "MULTI",
-      "priority": "act",
       "title": "Clearview AI loses in BC and Quebec courts: scraping faces from the web broke privacy law",
       "what": "BC's Court of Appeal upheld the BC Commissioner's order in February. In October, the Court of Québec upheld the Quebec regulator's 2021 order that Clearview stop collecting Quebecers' images and destroy their images and biometric identifiers. Leaving the Canadian market did not get the company out from under provincial law.",
       "why": "Photos and profiles posted online are still personal information. If you scrape, buy or use data built from scraped web content, you need a reasonable purpose and, usually, consent, wherever you are based.",
@@ -710,65 +574,6 @@
       "dateText": "Feb & Oct 2026"
     },
     {
-      "id": "loblaw",
-      "date": "2026-03-05",
-      "type": "regulator",
-      "jur": "FED",
-      "priority": "act",
-      "title": "Loblaw kept PC Optimum shopping histories after accounts were deleted",
-      "what": "The federal Privacy Commissioner found Loblaw was too slow to delete loyalty accounts and kept members' purchase histories afterwards. Removing names, emails and phone numbers did not make that data anonymous.",
-      "why": "This is one of the most practical decisions of the year. If you say you delete or anonymize data, check that you really do, on a schedule, and that what's left cannot be linked back to a person.",
-      "who": [
-        "smb",
-        "biz"
-      ],
-      "expert": [
-        "Breaches of PIPEDA Principle 4.5.3 (destroy, erase or make anonymous information no longer required) and timeliness in responding to requests.",
-        "Stripping direct identifiers was insufficient where transaction histories remained linkable; the organization must be able to show re-identification is not realistically possible, or delete.",
-        "Loblaw committed to faster request handling and an independent review of its anonymization process, with fixes where needed. No penalty is available under PIPEDA."
-      ],
-      "cite": "OPC, investigation of complaints regarding the PC Optimum program (news release March 5, 2026).",
-      "sources": [
-        [
-          "OPC news release",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260305/"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
-      "id": "children",
-      "date": "2026-03-25",
-      "type": "regulator",
-      "jur": "MULTI",
-      "priority": "prepare",
-      "title": "Children's privacy: global sweep finds most age checks easy to bypass",
-      "what": "The OPC and 26 other privacy authorities examined 876 websites and apps used by children. Nearly three-quarters of age checks could be bypassed, and more services now demand personal information before kids can fully use them.",
-      "why": "If your website, app, program or service is likely to be used by young people, regulators will expect high-privacy default settings, plain-language notices, minimal data collection and easy account deletion.",
-      "who": [
-        "tech",
-        "smb",
-        "public"
-      ],
-      "expert": [
-        "Sweep concerns included geolocation tracking, public-by-default settings and weak parental controls; authorities had concerns with about 41% of services reviewed.",
-        "The OPC's Children's Privacy Code followed in October 2026 (see the separate item); comments open until January 20, 2027.",
-        "C-36 would classify children's information as sensitive; C-34 adds platform duties. Expect convergence."
-      ],
-      "cite": "GPEN sweep results announced March 25, 2026; OPC, What We Heard report on the Children's Privacy Code consultation (2026).",
-      "sources": [
-        [
-          "OPC consultation report",
-          "https://www.priv.gc.ca/en/about-the-opc/what-we-do/consultations/completed-consultations/consultation-children-code/report_children-code_2026/"
-        ],
-        [
-          "Carters summary of the sweep",
-          "https://www.carters.ca/?p=15717"
-        ]
-      ],
-      "checked": "2026-10-22"
-    },
-    {
       "id": "scc-fb",
       "date": "2026-03-19",
       "type": "case",
@@ -802,40 +607,10 @@
       "checked": "2026-12-29"
     },
     {
-      "id": "classactions",
-      "date": "2026-06-04",
-      "type": "case",
-      "jur": "MULTI",
-      "priority": "context",
-      "title": "Privacy class actions: courts keep screening out weak claims, but Quebec and BC remain open doors",
-      "what": "Courts in Ontario and BC continue to refuse certification of privacy class actions that can't show who was harmed or how. Quebec courts allow broader claims, including for stress and anxiety after a breach, and BC's Privacy Act lets people sue even without proving financial loss.",
-      "why": "A data breach can still lead to a lawsuit, especially in Quebec and BC. Good security and a clear breach response reduce both the risk and the damages.",
-      "who": [
-        "biz",
-        "smb",
-        "health"
-      ],
-      "expert": [
-        "Certification refused: Cleaver v. Cadillac Fairview, 2025 BCSC 910 (facial-detection kiosks; no identifiable class); Donegani v. Facebook, 2025 ONSC 6020 (class definition); RateMDs Inc. v. Bleuler, 2025 BCCA 329 (no reasonable expectation of privacy in professional contact information).",
-        "Intrusion upon seclusion remains unavailable against a defendant that was itself hacked, but viable where the defendant intentionally accessed information (Trueman v. Rogers, 2025 ONSC 5972).",
-        "Quebec: Royer c. Capital One, 2025 QCCA 217 (broad recoverable damages); Harguindeguy c. Suncor, 2025 QCCS 3072 (punitive damages claim authorized).",
-        "BC: ICBC v. Ari, 2025 BCCA 131 (Privacy Act damages beyond nominal without proof of loss)."
-      ],
-      "cite": "See cases listed. Roundups: Bennett Jones (June 2026), McCarthy Tétrault (May 2026).",
-      "sources": [
-        [
-          "McCarthy Tétrault roundup",
-          "https://www.mccarthy.ca/en/insights/publications/data-breach-class-actions-key-developments-and-emerging-risks-2026-privacy-breach-insights-part-2"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
       "id": "powerschool",
       "date": "2026-05-12",
       "type": "regulator",
       "jur": "MULTI",
-      "priority": "act",
       "title": "PowerSchool breach: commissioners fault school boards for weak vendor oversight",
       "what": "After the 2024 PowerSchool cyberattack exposed student and staff data, the Ontario and Alberta commissioners (November 2025) and Newfoundland and Labrador's commissioner (May 2026) found that school boards had not paid enough attention to their vendor's security or prepared for a breach.",
       "why": "You stay responsible for personal information you hand to a software vendor. Know what your vendors hold, turn off access you don't need, and have a breach plan before you need it.",
@@ -858,33 +633,6 @@
         [
           "The Logic",
           "https://thelogic.co/briefing/privacy-commissioners-castigate-school-boards-responses-to-powerschool-cyberbreach/"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
-      "id": "aistrategy",
-      "date": "2026-06-04",
-      "type": "policy",
-      "jur": "FED",
-      "priority": "context",
-      "title": "National AI strategy commits to a fundamental right to privacy in law",
-      "what": "The Prime Minister launched \"AI for All\", a five-year national AI strategy. On privacy, it promises to modernize consumer privacy law, protect children's data, address deepfakes and create a Canada Trusted AI Certification.",
-      "why": "There is still no general AI law in Canada. This strategy explains the government's approach: rely on privacy, online safety and consumer law, plus voluntary certification, rather than one AI act.",
-      "who": [
-        "tech",
-        "biz"
-      ],
-      "expert": [
-        "Six pillars, including \"Protecting Canadians and Safeguarding Democracy\".",
-        "Regulatory commitments delivered through C-36 (privacy), C-34 (online safety) and a separate deepfakes bill; $50M for the Canadian AI Safety Institute.",
-        "No timeline for the certification program."
-      ],
-      "cite": "Launched June 4, 2026, by PM Carney and Minister Solomon.",
-      "sources": [
-        [
-          "Gowling WLG summary",
-          "https://gowlingwlg.com/en/insights-resources/articles/2026/canada-launches-ai-for-all-national-artificial-intelligence-strategy"
         ]
       ],
       "checked": "2026-10-04"
@@ -946,7 +694,6 @@
       "date": "2026-10-01",
       "type": "policy",
       "jur": "QC",
-      "priority": "prepare",
       "title": "Quebec regulator proposes 74 reforms, including consent you set once in your browser",
       "what": "Quebec's Commission d'accès à l'information tabled its five-year report with 74 recommendations. On October 1 it highlighted one: consent is failing online because of how much processing happens and because of manipulative \"dark pattern\" designs, so people should be able to accept or refuse some practices in one place, such as their browser.",
       "why": "Quebec's Law 25 is already the strictest privacy law in Canada and the CAI can impose penalties. If you have Quebec customers, watch for these ideas to become law, especially around cookies and consent banners.",
@@ -975,117 +722,10 @@
       "checked": "2026-10-04"
     },
     {
-      "id": "onscribes",
-      "date": "2026-01-15",
-      "dateText": "Jan 2026",
-      "type": "guidance",
-      "jur": "ON",
-      "priority": "act",
-      "title": "Ontario guidance on AI scribes in health care",
-      "what": "Ontario's Information and Privacy Commissioner published guidance for clinics, hospitals and practitioners using AI tools that listen to appointments and write notes. It expects a privacy impact assessment first, vendor agreements, and a trained person reviewing what the AI writes.",
-      "why": "If you run a clinic or health practice in Ontario, read this before adopting an AI scribe. Other regulators are likely to expect similar steps for AI tools in general.",
-      "who": [
-        "health",
-        "smb"
-      ],
-      "expert": [
-        "Covers governance committees, risk frameworks, data minimization and purpose limits, PIAs across the system lifecycle, safeguards, breach notification, training, confidentiality and end-user agreements, and bias risks including off-label use.",
-        "Builds on the IPC and Ontario Human Rights Commission's joint principles for responsible AI (Jan. 21, 2026): valid and reliable, safe, privacy protective, human-rights affirming, transparent, accountable."
-      ],
-      "cite": "IPC Ontario, AI Scribes: Key Considerations for the Health Sector (January 2026), under PHIPA.",
-      "sources": [
-        [
-          "Baker McKenzie analysis",
-          "https://www.bakermckenzie.com/en/insight/publications/2026/03/canada-ontario-ai-scribe-guidance-signals-emerging-regulatory-baseline"
-        ],
-        [
-          "IPC Ontario",
-          "https://www.ipc.on.ca/"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
-      "id": "onpia",
-      "date": "2026-08-13",
-      "type": "guidance",
-      "jur": "ON",
-      "priority": "act",
-      "title": "Ontario updates its privacy impact assessment guide for public institutions",
-      "what": "The Ontario IPC released a refreshed step-by-step guide to privacy impact assessments for provincial and municipal institutions launching new programs or technology.",
-      "why": "A good free template. Even private organizations can use it to structure their own assessments.",
-      "who": [
-        "public"
-      ],
-      "expert": [
-        "Applies to institutions under FIPPA and MFIPPA. Useful companion to the AI principles and AI scribe guidance."
-      ],
-      "cite": "IPC Ontario, Planning for Success: Privacy Impact Assessment Guide (Aug. 2026).",
-      "sources": [
-        [
-          "IPC Ontario guide",
-          "https://www.ipc.on.ca/en/resources/planning-success-privacy-impact-assessment-guide-ontarios-public-institutions"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
-      "id": "bcidtheft",
-      "date": "2026-08-31",
-      "type": "guidance",
-      "jur": "BC",
-      "priority": "act",
-      "title": "BC commissioner publishes identity theft guidance for organizations and individuals",
-      "what": "BC's Information and Privacy Commissioner released guidance on preventing and responding to identity theft, aimed at public bodies, businesses and individuals.",
-      "why": "Practical for small organizations that collect ID documents, account numbers or other details useful to fraudsters.",
-      "who": [
-        "smb",
-        "public",
-        "biz"
-      ],
-      "expert": [
-        "Read with BC PIPA s. 34 (reasonable security arrangements) and FIPPA s. 30."
-      ],
-      "cite": "OIPC BC news release, Aug. 31, 2026.",
-      "sources": [
-        [
-          "OIPC BC news",
-          "https://oipc.bc.ca/documents/news-releases/3228"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
-      "id": "opcar",
-      "date": "2026-06-04",
-      "type": "regulator",
-      "jur": "FED",
-      "priority": "context",
-      "title": "Complaints to the federal Privacy Commissioner more than doubled",
-      "what": "The OPC's annual report shows complaints about businesses rose 109% to 3,044 in 2025-26. Reported business breaches affected more than 20 million Canadians.",
-      "why": "People are more aware of their rights and more likely to complain, and AI-powered search tools are part of the reason. Expect more access and deletion requests.",
-      "who": [
-        "biz",
-        "smb"
-      ],
-      "expert": [
-        "Privacy Act complaints rose 62% to 3,146. Report theme: \"Championing privacy in the age of AI.\""
-      ],
-      "cite": "OPC Annual Report to Parliament 2025-2026, released June 4, 2026.",
-      "sources": [
-        [
-          "OPC news release",
-          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260604/"
-        ]
-      ],
-      "checked": "2026-10-04"
-    },
-    {
       "id": "bellbreach",
       "date": "2026-12-17",
       "type": "regulator",
       "jur": "FED",
-      "priority": "act",
       "title": "Privacy Commissioner investigates Bell Canada breach involving reported use of AI",
       "what": "On December 17 the Commissioner opened an investigation into a November 2026 breach at Bell Canada, where an attacker reportedly used AI tools to get into internal systems. Bell told the OPC about it on November 23 and has begun notifying customers.",
       "why": "If you are a Bell customer, watch for a notice and be wary of follow-up phishing. Organizations should test whether their safeguards and breach response hold up against faster, automated attacks.",
