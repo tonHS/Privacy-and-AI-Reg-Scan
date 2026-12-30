@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "brief": [
     {
       "title": "Lawful access is now law, but not yet in force.",
@@ -16,16 +16,30 @@
       ]
     },
     {
-      "title": "AI-assisted intrusions: a Bell investigation and federal breach numbers.",
-      "text": "The Privacy Commissioner opened an investigation on December 17 into a November breach at Bell Canada, where an attacker reportedly used AI tools. Separately, Global Affairs Canada says about 4,600 people or organizations were affected by the breach of its export-permit system.",
+      "title": "Two large breaches to watch: Alberta's government and Bell.",
+      "text": "Alberta says up to about 350,000 people may be affected by a breach of government systems, including health care and social insurance numbers. Separately, the federal Privacy Commissioner opened an investigation on December 17 into a November breach at Bell Canada, where an attacker reportedly used AI tools.",
       "sources": [
+        [
+          "Government of Alberta: cybersecurity incident",
+          "https://www.alberta.ca/cybersecurity-incident"
+        ],
         [
           "OPC news release (Dec. 17, 2026)",
           "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/"
+        ]
+      ]
+    },
+    {
+      "title": "Clearview AI has now lost at Alberta's top court too.",
+      "text": "On December 4 the Alberta Court of Appeal upheld the order to stop collecting Albertans' faces from the web and delete the data. Courts in BC and Quebec upheld similar orders earlier this year.",
+      "sources": [
+        [
+          "2026 ABCA 400 (Alberta Court of Appeal)",
+          "https://www.albertacourts.ca/docs/default-source/ca/2026abca0400.pdf?sfvrsn=fb9da782_1"
         ],
         [
-          "Global Affairs Canada update",
-          "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html"
+          "Alberta OIPC release (Dec. 10, 2026)",
+          "https://oipc.ab.ca/alberta-court-of-appeal-upholds-information-and-privacy-commissioners-order-regarding-clearview-ai/"
         ]
       ]
     },
@@ -84,8 +98,8 @@
     },
     {
       "when": "Ongoing",
-      "what": "AI-assisted breach investigations (Bell; federal networks)",
-      "why": "The OPC has released no findings on Bell. Watch for further federal notifications or findings."
+      "what": "Breach follow-up (Bell; Alberta government; federal networks)",
+      "why": "The OPC has released no findings on Bell. Alberta's count of affected people may change, and its Commissioner will review the province's breach notice."
     },
     {
       "when": "Coming weeks",
@@ -99,6 +113,36 @@
     }
   ],
   "items": [
+    {
+      "id": "abgovbreach",
+      "date": "2026-12-22",
+      "type": "regulator",
+      "jur": "AB",
+      "title": "Alberta government breach may affect up to about 350,000 people",
+      "what": "The Government of Alberta says someone got into its computer systems without permission, took information and published some of it online. The incident was reported to it on December 12. As of its December 22 update, up to about 350,000 people may be affected, and that number may change. The data includes names, birth dates, addresses, Alberta health care numbers and social insurance numbers, though not every type for every person.",
+      "why": "If you live in Alberta or have dealt with its government, watch for a direct notice. The province says confirmed affected people will be offered credit monitoring. Public bodies should check that they can notify people and the Commissioner quickly.",
+      "who": [
+        "public",
+        "health"
+      ],
+      "expert": [
+        "Under Alberta's Protection of Privacy Act, a public body must notify affected individuals, the Commissioner and the Minister where there is a real risk of significant harm.",
+        "The OIPC said on December 17 that it had not yet received a breach notice and would review compliance with the Act's ministerial regulation once it did. It has published no findings.",
+        "The Protection of Privacy Act covers Alberta public bodies. Private-sector organizations in Alberta follow PIPA."
+      ],
+      "cite": "Government of Alberta, Cybersecurity incident (updated Dec. 22, 2026); Alberta OIPC statement, Dec. 17, 2026.",
+      "sources": [
+        [
+          "Government of Alberta: cybersecurity incident",
+          "https://www.alberta.ca/cybersecurity-incident"
+        ],
+        [
+          "Alberta OIPC statement (Dec. 17, 2026)",
+          "https://oipc.ab.ca/alberta-information-and-privacy-commissioner-statement-on-the-cyberattack-experienced-by-government-of-alberta/"
+        ]
+      ],
+      "checked": "2026-12-30"
+    },
     {
       "id": "fedcyber2026",
       "date": "2026-11-25",
@@ -137,33 +181,6 @@
         ]
       ],
       "checked": "2026-12-29"
-    },
-    {
-      "id": "onmotbreach",
-      "date": "2026-11-27",
-      "type": "guidance",
-      "jur": "ON",
-      "title": "Ontario IPC publishes Ministry of Transportation breach guidance on the RROSH threshold",
-      "what": "On November 27 the Ontario Information and Privacy Commissioner published a resource using the Ministry of Transportation as a case study for assessing whether a privacy breach meets the \"real risk of significant harm\" (RROSH) threshold that triggers mandatory reporting under FIPPA and notification of affected individuals.",
-      "why": "If you are an Ontario public institution, this is the clearest walkthrough available of how the IPC will evaluate whether your breach requires you to report and notify. Use it to test your own breach-response procedures.",
-      "who": [
-        "health",
-        "biz",
-        "public"
-      ],
-      "expert": [
-        "RROSH is the trigger for mandatory breach reporting to the IPC and notification of affected individuals under the Freedom of Information and Protection of Privacy Act (R.S.O. 1990, c. F.31) as amended.",
-        "The IPC's resource uses the MoT breach as a worked example of factors that inform the RROSH analysis: sensitivity of information, number of individuals affected, likelihood of misuse, and mitigating factors (e.g., encryption).",
-        "Published November 27, 2026. This is guidance, not a binding order or report of findings."
-      ],
-      "cite": "IPC Ontario, Ministry of Transportation Breach: Assessing the Real Risk of Significant Harm Threshold under FIPPA (Nov. 27, 2026); FIPPA, R.S.O. 1990, c. F.31.",
-      "sources": [
-        [
-          "IPC Ontario news releases",
-          "https://www.ipc.on.ca/en/media-centre/news-releases"
-        ]
-      ],
-      "checked": "2026-12-01"
     },
     {
       "id": "surveillancepricing",
@@ -312,7 +329,7 @@
           "https://www.weirfoulds.com/bill-c-36-and-the-future-of-canadas-federal-private-sector-privacy-law-what-has-changed-what-it-means-and-what-to-do-now"
         ]
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "c34",
@@ -332,7 +349,8 @@
         "Under-16 account restriction can be exempted where the regulator is satisfied sufficient safeguards exist.",
         "Part 2 creates the Digital Safety Commission of Canada with audit, compliance-order and AMP powers.",
         "Privacy angle: accredited researchers get a regulator-supervised, \"privacy-preserving\" route to platform data. Age-assurance methods are left to regulation and guidance.",
-        "CHPC meetings 53 to 59 ran Nov. 17 to Dec. 8, 2026. Written briefs of up to 2,000 words are due 11:59 p.m. ET on January 11, 2027."
+        "CHPC meetings 53 to 59 ran Nov. 17 to Dec. 8, 2026. Written briefs of up to 2,000 words are due 11:59 p.m. ET on January 11, 2027.",
+        "The Privacy Commissioner made four recommendations in December: align the age-verification provisions (ss. 22(2), 27(2)) with s. 12(2) of Bill S-209 so only strictly necessary data is collected; drop the reasonable-expectation-of-privacy test from the definition of intimate content communicated without consent (s. 2(1)); require digital safety plans to cover express consent for intimate content; and weigh synthetic-content harms when judging labelling (s. 37(2))."
       ],
       "cite": "Bill C-34, 45th Parl., 1st Sess. Introduced June 10, 2026 (Canadian Heritage). Referred to CHPC Oct. 29, 2026.",
       "sources": [
@@ -345,6 +363,10 @@
           "https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976"
         ],
         [
+          "OPC letter to the committee on C-34 (Dec. 2026)",
+          "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261207_c34/"
+        ],
+        [
           "Government backgrounder",
           "https://www.canada.ca/en/canadian-heritage/news/2026/06/government-of-canada-introduces-legislation-to-combat-online-harms-particularly-those-impacting-children.html"
         ],
@@ -353,7 +375,7 @@
           "https://www.nationalobserver.com/2026/11/23/news/youth-social-media-ban-committee"
         ]
       ],
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "id": "c22",
@@ -534,11 +556,11 @@
     },
     {
       "id": "clearview",
-      "date": "2026-10-16",
+      "date": "2026-12-04",
       "type": "case",
       "jur": "MULTI",
-      "title": "Clearview AI loses in BC and Quebec courts: scraping faces from the web broke privacy law",
-      "what": "BC's Court of Appeal upheld the BC Commissioner's order in February. In October, the Court of Québec upheld the Quebec regulator's 2021 order that Clearview stop collecting Quebecers' images and destroy their images and biometric identifiers. Leaving the Canadian market did not get the company out from under provincial law.",
+      "title": "Clearview AI loses in Alberta, BC and Quebec courts: scraping faces from the web broke privacy law",
+      "what": "On December 4, Alberta's Court of Appeal unanimously upheld the Alberta Commissioner's order that Clearview stop collecting Albertans' images and delete what it holds. BC's Court of Appeal upheld a similar BC order in February, and the Court of Québec upheld the Quebec regulator's order in October. Leaving the Canadian market did not get the company out from under provincial law.",
       "why": "Photos and profiles posted online are still personal information. If you scrape, buy or use data built from scraped web content, you need a reasonable purpose and, usually, consent, wherever you are based.",
       "who": [
         "tech",
@@ -549,10 +571,20 @@
         "Commissioner reasonably rejected reliance on the \"publicly available\" exception given the unreasonable purposes of collection.",
         "Order to cease collection and delete BC residents' data upheld as reasonable and enforceable.",
         "Quebec: the Court of Québec rejected Clearview's arguments that it lacks a real and substantial connection to Quebec, that its collection served a serious and legitimate interest, and that the consent requirements unjustifiably limit freedom of expression (CAI news, Oct. 16, 2026). Neutral citation not confirmed; decision published on SOQUIJ.",
-        "Provinces are not aligned: in Clearview AI Inc. v. Alberta (IPC), 2025 ABKB 287, the court found Alberta's narrow publicly-available exception unconstitutional in part."
+        "Alberta: 2026 ABCA 400 dismissed the appeal from 2025 ABKB 287. PIPA applies to Clearview; appearing in a photo on a public website does not mean the person provided it for publication; and the Commissioner reasonably found the purpose was mass identification and surveillance.",
+        "Still open: the lower court found Alberta's narrow \"publicly available\" exception unconstitutional in part. That finding was not cross-appealed, and the Court of Appeal declined to comment on it.",
+        "Alberta details verified December 30, 2026; BC and Quebec details last verified October 22, 2026."
       ],
-      "cite": "Clearview AI Inc. v. British Columbia (Information and Privacy Commissioner), 2026 BCCA 67 (Feb. 18, 2026); Court of Québec decision upholding CAI order (reported Oct. 16, 2026). BC PIPA, SBC 2003, c. 63; Quebec Private Sector Act, CQLR c. P-39.1.",
+      "cite": "Clearview AI Inc v Alberta (Information and Privacy Commissioner), 2026 ABCA 400 (Dec. 4, 2026); Clearview AI Inc. v. British Columbia (Information and Privacy Commissioner), 2026 BCCA 67 (Feb. 18, 2026); Court of Québec decision upholding CAI order (reported Oct. 16, 2026). Alberta PIPA, SA 2003, c. P-6.5; BC PIPA, SBC 2003, c. 63; Quebec Private Sector Act, CQLR c. P-39.1.",
       "sources": [
+        [
+          "2026 ABCA 400 (Alberta Court of Appeal)",
+          "https://www.albertacourts.ca/docs/default-source/ca/2026abca0400.pdf?sfvrsn=fb9da782_1"
+        ],
+        [
+          "Alberta OIPC release (Dec. 10, 2026)",
+          "https://oipc.ab.ca/alberta-court-of-appeal-upholds-information-and-privacy-commissioners-order-regarding-clearview-ai/"
+        ],
         [
           "Dentons/DWW summary",
           "https://www.dww.com/articles/clearview-ai-breached-bc-privacy-law-appeal-court-holds"
@@ -571,7 +603,7 @@
         ]
       ],
       "checked": "2026-10-22",
-      "dateText": "Feb & Oct 2026"
+      "dateText": "Feb, Oct & Dec 2026"
     },
     {
       "id": "scc-fb",
@@ -608,11 +640,11 @@
     },
     {
       "id": "powerschool",
-      "date": "2026-05-12",
+      "date": "2026-12-10",
       "type": "regulator",
       "jur": "MULTI",
-      "title": "PowerSchool breach: commissioners fault school boards for weak vendor oversight",
-      "what": "After the 2024 PowerSchool cyberattack exposed student and staff data, the Ontario and Alberta commissioners (November 2025) and Newfoundland and Labrador's commissioner (May 2026) found that school boards had not paid enough attention to their vendor's security or prepared for a breach.",
+      "title": "PowerSchool breach: company meets its federal commitments; school boards faulted on vendor oversight",
+      "what": "On December 10 the federal Privacy Commissioner said PowerSchool had completed the security improvements it promised after its 2024 breach, and closed his follow-up. Earlier, the Ontario and Alberta commissioners (November 2025) and Newfoundland and Labrador's commissioner (May 2026) found that school boards had not paid enough attention to their vendor's security or prepared for a breach.",
       "why": "You stay responsible for personal information you hand to a software vendor. Know what your vendors hold, turn off access you don't need, and have a breach plan before you need it.",
       "who": [
         "public",
@@ -620,12 +652,18 @@
         "biz"
       ],
       "expert": [
+        "Federal: PowerSchool gave the OPC a letter of commitment in July 2025, including stronger monitoring and detection tools, and later reported completing it. The investigation was under PIPEDA.",
         "Findings include remote-access functions left continuously enabled and inadequate incident-response readiness at boards.",
         "Commissioners recommended more provincial funding and technical support for boards' privacy and security programs.",
-        "NL OIPC Report P-2026-001 (May 12, 2026)."
+        "NL OIPC Report P-2026-001 (May 12, 2026).",
+        "Federal details verified December 30, 2026; provincial details last verified October 4, 2026."
       ],
-      "cite": "Ontario IPC and Alberta OIPC reports (Nov. 18, 2025); NL OIPC Report P-2026-001.",
+      "cite": "OPC news release, Dec. 10, 2026; Ontario IPC and Alberta OIPC reports (Nov. 18, 2025); NL OIPC Report P-2026-001.",
       "sources": [
+        [
+          "OPC news release (Dec. 10, 2026)",
+          "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261210/"
+        ],
         [
           "NL OIPC release",
           "https://www.gov.nl.ca/releases/2026/oipc/0512n01/"

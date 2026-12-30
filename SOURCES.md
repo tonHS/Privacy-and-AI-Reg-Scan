@@ -41,16 +41,19 @@ Law firm bulletins (e.g., Fasken, Osler, Bennett Jones, McCarthy Tétrault, Blak
 ## 2. Cited in the current edition
 
 <!-- cited:start -->
-_Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
+_Generated from `scan.json` (current to 2026-12-30). Do not edit by hand._
 
 ### Monthly brief
 
 - **Lawful access is now law, but not yet in force.**
   - [LEGISinfo: C-22 (Royal Assent Dec. 16)](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
   - [Lawful Access Act, 2026 (assented text)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent)
-- **AI-assisted intrusions: a Bell investigation and federal breach numbers.**
+- **Two large breaches to watch: Alberta's government and Bell.**
+  - [Government of Alberta: cybersecurity incident](https://www.alberta.ca/cybersecurity-incident)
   - [OPC news release (Dec. 17, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/)
-  - [Global Affairs Canada update](https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html)
+- **Clearview AI has now lost at Alberta's top court too.**
+  - [2026 ABCA 400 (Alberta Court of Appeal)](https://www.albertacourts.ca/docs/default-source/ca/2026abca0400.pdf?sfvrsn=fb9da782_1)
+  - [Alberta OIPC release (Dec. 10, 2026)](https://oipc.ab.ca/alberta-court-of-appeal-upholds-information-and-privacy-commissioners-order-regarding-clearview-ai/)
 - **The new privacy and online safety bills carry into 2027.**
   - [LEGISinfo: Bill C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
   - [CHPC study page (briefs)](https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976)
@@ -58,6 +61,10 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
 
 ### Items
 
+- **Alberta government breach may affect up to about 350,000 people** · AB · 2026-12-22 · last checked 2026-12-30
+  - Citation: Government of Alberta, Cybersecurity incident (updated Dec. 22, 2026); Alberta OIPC statement, Dec. 17, 2026.
+  - [Government of Alberta: cybersecurity incident](https://www.alberta.ca/cybersecurity-incident)
+  - [Alberta OIPC statement (Dec. 17, 2026)](https://oipc.ab.ca/alberta-information-and-privacy-commissioner-statement-on-the-cyberattack-experienced-by-government-of-alberta/)
 - **Privacy Commissioner investigates Bell Canada breach involving reported use of AI** · FED · 2026-12-17 · last checked 2026-12-29
   - Citation: OPC news release, Dec. 17, 2026.
   - [OPC news release (Dec. 17, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261217/)
@@ -67,12 +74,22 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - [Lawful Access Act, 2026 (assented text)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent)
   - [Senate Debates, Dec. 14, 2026](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e)
   - [OPC statement to Senate SECD (Nov. 2, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/)
+- **PowerSchool breach: company meets its federal commitments; school boards faulted on vendor oversight** · MULTI · 2026-12-10 · last checked 2026-10-04
+  - Citation: OPC news release, Dec. 10, 2026; Ontario IPC and Alberta OIPC reports (Nov. 18, 2025); NL OIPC Report P-2026-001.
+  - [OPC news release (Dec. 10, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261210/)
+  - [NL OIPC release](https://www.gov.nl.ca/releases/2026/oipc/0512n01/)
+  - [The Logic](https://thelogic.co/briefing/privacy-commissioners-castigate-school-boards-responses-to-powerschool-cyberbreach/)
+- **Clearview AI loses in Alberta, BC and Quebec courts: scraping faces from the web broke privacy law** · MULTI · Feb, Oct & Dec 2026 · last checked 2026-10-22
+  - Citation: Clearview AI Inc v Alberta (Information and Privacy Commissioner), 2026 ABCA 400 (Dec. 4, 2026); Clearview AI Inc. v. British Columbia (Information and Privacy Commissioner), 2026 BCCA 67 (Feb. 18, 2026); Court of Québec decision upholding CAI order (reported Oct. 16, 2026). Alberta PIPA, SA 2003, c. P-6.5; BC PIPA, SBC 2003, c. 63; Quebec Private Sector Act, CQLR c. P-39.1.
+  - [2026 ABCA 400 (Alberta Court of Appeal)](https://www.albertacourts.ca/docs/default-source/ca/2026abca0400.pdf?sfvrsn=fb9da782_1)
+  - [Alberta OIPC release (Dec. 10, 2026)](https://oipc.ab.ca/alberta-court-of-appeal-upholds-information-and-privacy-commissioners-order-regarding-clearview-ai/)
+  - [Dentons/DWW summary](https://www.dww.com/articles/clearview-ai-breached-bc-privacy-law-appeal-court-holds)
+  - [CAI: Court of Québec upholds order (French)](https://www.cai.gouv.qc.ca/actualites/clearview-ai-lordonnance-de-la-commission-confirmee-par-la-cour-du-quebec)
+  - [Court of Québec decision (SOQUIJ)](https://citoyens.soquij.qc.ca/ID=2116516489BD92D6D9A6133652EEF32B)
+  - [CTV News](https://www.ctvnews.ca/vancouver/article/clearview-ai-loses-bc-appeal-of-findings-over-facial-recognition-privacy-breaches/)
 - **Meta commits to fix how Canadians recover hacked or disabled accounts** · FED · 2026-12-03 · last checked 2026-12-29
   - Citation: OPC news release, Dec. 3, 2026.
   - [OPC news release (Dec. 3, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/)
-- **Ontario IPC publishes Ministry of Transportation breach guidance on the RROSH threshold** · ON · 2026-11-27 · last checked 2026-12-01
-  - Citation: IPC Ontario, Ministry of Transportation Breach: Assessing the Real Risk of Significant Harm Threshold under FIPPA (Nov. 27, 2026); FIPPA, R.S.O. 1990, c. F.31.
-  - [IPC Ontario news releases](https://www.ipc.on.ca/en/media-centre/news-releases)
 - **AI-enabled intrusions on federal networks: export-permit breach affected about 4,600** · FED · 2026-11-25 · last checked 2026-12-29
   - Citation: Global Affairs Canada update (Dec. 2026); Canadian Centre for Cyber Security, Dec. 3, 2026.
   - [Global Affairs Canada update](https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html)
@@ -99,12 +116,6 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - [OPC news release (Oct. 20, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/)
   - [Children's Privacy Code](https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/protection-of-children-for-businesses/childrens-privacy-code/children-code-final-report-2026/)
   - [Youth version](https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/protection-of-children-for-businesses/childrens-privacy-code/children-code-youth-version-2026/)
-- **Clearview AI loses in BC and Quebec courts: scraping faces from the web broke privacy law** · MULTI · Feb & Oct 2026 · last checked 2026-10-22
-  - Citation: Clearview AI Inc. v. British Columbia (Information and Privacy Commissioner), 2026 BCCA 67 (Feb. 18, 2026); Court of Québec decision upholding CAI order (reported Oct. 16, 2026). BC PIPA, SBC 2003, c. 63; Quebec Private Sector Act, CQLR c. P-39.1.
-  - [Dentons/DWW summary](https://www.dww.com/articles/clearview-ai-breached-bc-privacy-law-appeal-court-holds)
-  - [CAI: Court of Québec upholds order (French)](https://www.cai.gouv.qc.ca/actualites/clearview-ai-lordonnance-de-la-commission-confirmee-par-la-cour-du-quebec)
-  - [Court of Québec decision (SOQUIJ)](https://citoyens.soquij.qc.ca/ID=2116516489BD92D6D9A6133652EEF32B)
-  - [CTV News](https://www.ctvnews.ca/vancouver/article/clearview-ai-loses-bc-appeal-of-findings-over-facial-recognition-privacy-breaches/)
 - **Recording customer calls: OPC updates guidance and treats voiceprints as sensitive biometrics** · FED · 2026-10-08 · last checked 2026-10-22
   - Citation: OPC, Recording of customer telephone calls (updated Oct. 8, 2026).
   - [OPC news release (Oct. 8, 2026)](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261008/)
@@ -119,7 +130,7 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
 - **AI transparency consultation closed September 23; results not yet published** · FED · 2026-07-23 · last checked 2026-11-24
   - Citation: ISED consultation, July 23 – Sept. 23, 2026.
   - [ISED announcement](https://www.canada.ca/en/innovation-science-economic-development/news/2026/07/government-of-canada-launches-public-consultation-on-ai-transparency.html)
-- **Bill C-36: a new federal private-sector privacy law is before Parliament** · FED · 2026-06-15 · last checked 2026-12-29
+- **Bill C-36: a new federal private-sector privacy law is before Parliament** · FED · 2026-06-15 · last checked 2026-12-30
   - Citation: Bill C-36, 45th Parl., 1st Sess. Sponsor: Hon. Evan Solomon, Minister of Artificial Intelligence and Digital Innovation. First reading June 15, 2026.
   - [LEGISinfo: Bill C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
   - [openparliament.ca summary](https://openparliament.ca/bills/45-1/C-36/)
@@ -128,16 +139,13 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - Citation: S.C. 2026, c. 9 (former Bill C-8).
   - [Act as assented (S.C. 2026, c. 9)](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-8/royal-assent)
   - [openparliament.ca](https://openparliament.ca/bills/45-1/C-8/)
-- **Bill C-34: Safe Social Media Act is at committee; briefs due January 11** · FED · 2026-06-10 · last checked 2026-12-29
+- **Bill C-34: Safe Social Media Act is at committee; briefs due January 11** · FED · 2026-06-10 · last checked 2026-12-30
   - Citation: Bill C-34, 45th Parl., 1st Sess. Introduced June 10, 2026 (Canadian Heritage). Referred to CHPC Oct. 29, 2026.
   - [LEGISinfo: Bill C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34)
   - [CHPC study page (briefs)](https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976)
+  - [OPC letter to the committee on C-34 (Dec. 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261207_c34/)
   - [Government backgrounder](https://www.canada.ca/en/canadian-heritage/news/2026/06/government-of-canada-introduces-legislation-to-combat-online-harms-particularly-those-impacting-children.html)
   - [National Observer: committee testimony (Nov. 23, 2026)](https://www.nationalobserver.com/2026/11/23/news/youth-social-media-ban-committee)
-- **PowerSchool breach: commissioners fault school boards for weak vendor oversight** · MULTI · 2026-05-12 · last checked 2026-10-04
-  - Citation: Ontario IPC and Alberta OIPC reports (Nov. 18, 2025); NL OIPC Report P-2026-001.
-  - [NL OIPC release](https://www.gov.nl.ca/releases/2026/oipc/0512n01/)
-  - [The Logic](https://thelogic.co/briefing/privacy-commissioners-castigate-school-boards-responses-to-powerschool-cyberbreach/)
 - **OpenAI breached Canadian privacy law in building ChatGPT, four commissioners find** · MULTI · 2026-05-06 · last checked 2026-10-04
   - Citation: Joint investigation of OpenAI OpCo, LLC (OPC, CAI, OIPC BC, OIPC AB), May 6, 2026. Complaint opened April 4, 2023.
   - [Commissioner's statement](https://www.priv.gc.ca/en/opc-news/speeches-and-statements/2026/s-d_260506/)
@@ -147,7 +155,7 @@ _Generated from `scan.json` (current to 2026-12-29). Do not edit by hand._
   - [SCC case docket](https://www.scc-csc.ca/cases-dossiers/search-recherche/41538/)
   - [Bennett Jones preview](https://www.bennettjones.com/Insights/Blogs/2026/03/Privacy-Goes-to-the-Top-Court)
 
-_20 items, 48 unique source links._
+_20 items, 53 unique source links._
 <!-- cited:end -->
 
 ## 3. Update log
@@ -164,3 +172,4 @@ _20 items, 48 unique source links._
 | 2026-12-01 | LEGISinfo (C-22, C-34, C-36), OPC news releases, CTV News / CBC / Global News, Ontario IPC, openparliament.ca | AI-enabled federal cyberattack (fedcyber2026); OPC AI and vulnerable groups submission (aivulnerable); Ontario IPC MoT breach RROSH guidance (onmotbreach) | C-22 stage updated to 5 (Senate report stage, 11 amendments approved Nov. 25, report tabled Nov. 26); C-34 meeting 56 (Nov. 26) added; C-36 debate Nov. 30 noted; brief rewritten around cyberattack, C-22 amendments, AI-vulnerable guidance, Children's Code deadline; watch list updated | — |
 | 2026-12-29 | LEGISinfo (C-22, C-34, C-36, bill list), Act texts (C-22, C-8), Senate Debates Dec. 14, CHPC study page, SCC docket 41538, OPC releases (Dec. 3, 17), Global Affairs Canada, Cyber Centre, Ontario IPC and CAI news lists | Bell Canada breach investigation (Dec. 17); Meta account-recovery commitment (Dec. 3) | C-22 Royal Assent (S.C. 2026, c. 34) and commencement; federal breach figures, and military portal corrected to no data breach; removed wrong statement that the Privacy Act requires breach reporting; C-34 committee and Jan. 11 brief deadline; C-36 and SCC re-verified; C-8 critical-systems duties marked not yet in force by statute; surveillance pricing source link; brief and watch list rewritten | Watch: C-22 Senate third reading (resolved) |
 | 2026-12-29 | Format change, no new source checks | — | Scan limited to 20 items; "Act now" and "Prepare" labels removed; items now sorted newest first; C-22 dated to Royal Assent (Dec 16) | 12 items: aivulnerable, gpa2026, smartdevices, westjet, loblaw, children, classactions, aistrategy, onscribes, onpia, bcidtheft, opcar |
+| 2026-12-30 | LEGISinfo (C-36, C-34 and full bill list), OPC releases (Dec. 1, 8, 9, 10) and C-34 letter, Alberta OIPC, Government of Alberta, Alberta Court of Appeal, Ontario IPC, BC OIPC, Canada Gazette (Dec. 26). SCC docket 41538 and the CAI site could not be opened | Alberta government breach (abgovbreach) | Clearview: Alberta Court of Appeal decision (2026 ABCA 400); PowerSchool: federal follow-up closed Dec. 10; C-34: OPC's four recommendations; brief and watch list | onmotbreach (to stay at 20 items) |
